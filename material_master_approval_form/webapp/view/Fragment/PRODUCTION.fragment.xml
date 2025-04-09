@@ -1,0 +1,340 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core"
+	xmlns:f="sap.ui.layout.form"
+		xmlns:l="sap.ui.layout">
+		 <VBox>
+		<f:SimpleForm id="productionplantdata"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title=""
+			labelSpanXL="4"
+			labelSpanL="3"
+			labelSpanM="4"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="0"
+			emptySpanL="4"
+			emptySpanM="0"
+			emptySpanS="0"
+			columnsXL="2"
+			columnsL="2"
+			columnsM="2"
+			singleContainerFullSize="false" >
+			<f:content>
+				<core:Title text="" />
+				<Label text="MRP Group" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/MRP_GROUP}"
+					selectedKey="{context>/production_plant/MRP_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/mrpGroup',length : 10000,
+						sorter: { path: 'MRPGroupName' }
+					}">
+					<core:ListItem key="{baseModel>MRPGroupName}" text="{baseModel>MRPGroup}" additionalText="{baseModel>MRPGroupName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/MRP_GROUP_TEXT}"></Text>
+				<!-- <Input value="{context>/production_plant/MRP_GROUP}" editable="{context>/PRODUCTION}" change="OnProduction"/> -->
+
+				<Label text="ABC Indicator" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/ABC_INDICATOR}"
+					selectedKey="{context>/production_plant/ABC_INDICATOR_TEXT}"
+					items="{
+						path: 'baseModel>/abcIndicator',length : 10000,
+						sorter: { path: 'ABCIndicatorDesc' }
+					}">
+					<core:ListItem key="{baseModel>ABCIndicatorDesc}" text="{baseModel>ABCIndicator}" additionalText="{baseModel>ABCIndicatorDesc}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/ABC_INDICATOR_TEXT}"></Text>
+				<!-- <Input value="{context>/production_plant/ABC_INDICATOR}" editable="{context>/PRODUCTION}" change="OnProduction"></Input> -->
+
+				<Label text="MRP Type" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/MRP_TYPE}"
+					selectedKey="{context>/production_plant/MRP_TYPE_TEXT}"
+					items="{
+						path: 'baseModel>/mrpType',length : 10000,
+						sorter: { path: 'MRPTypeName' }
+					}">
+					<core:ListItem key="{baseModel>MRPTypeName}" text="{baseModel>MRPType}" additionalText="{baseModel>MRPTypeName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/MRP_TYPE_TEXT}"></Text>
+				<!-- <Input value="{context>/production_plant/MRP_TYPE}" editable="{context>/PRODUCTION}" change="OnProduction"></Input> -->
+
+				<Label text="Reorder Point" />
+				<Input value="{context>/production_plant/REORDER_POINT}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+				
+				<Label text="MRP Controller" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/MRP_CONTROLLER}"
+					selectedKey="{context>/production_plant/MRP_CONTROLLER_TEXT}"
+					items="{
+						path: 'baseModel>/mrpController',length : 10000,
+						sorter: { path: 'MRPControllerName' }
+					}">
+					<core:ListItem key="{baseModel>MRPControllerName}" text="{baseModel>MRPController}" additionalText="{baseModel>MRPControllerName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/MRP_CONTROLLER_TEXT}"></Text>
+				<!-- <Input value="{context>/production_plant/MRP_CONTROLLER}" editable="{context>/PRODUCTION}" change="OnProduction"></Input> -->
+
+				
+
+				<Label text="Lot Sizing Procedure" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/LOT_SIZING_PROC}"
+					selectedKey="{context>/production_plant/LOT_SIZING_PROC_TEXT}"
+					items="{
+						path: 'baseModel>/mrpLotSize',length : 10000,
+						sorter: { path: 'MaterialLotSizingProcedureName' }
+					}">
+					<core:ListItem key="{baseModel>MaterialLotSizingProcedureName}" text="{baseModel>MaterialLotSizingProcedure}" additionalText="{baseModel>MaterialLotSizingProcedureName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/LOT_SIZING_PROC_TEXT}"></Text>
+				<!-- <Input value="{context>/production_plant/LOT_SIZING_PROC}" editable="{context>/PRODUCTION}" change="OnProduction"></Input> -->
+
+				<Label text="Minimum Lot Size" />
+				<Input value="{context>/production_plant/MINIMUM_LOT_SIZE}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+
+				<Label text="Maximum Lot Size" />
+				<Input value="{context>/production_plant/MAXIMUM_LOT_SIZE}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+
+				
+				<Label text="Fixed Lot Size" />
+				<Input value="{context>/production_plant/FIXED_LOT_SIZE}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+
+				<Label text="Max Stock Level" />
+				<Input value="{context>/production_plant/MAX_STOCK_LEVEL}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+
+				<Label text="Assembly Scrap Percentage" />
+				<Input value="{context>/production_plant/ASSEMBLY_SCRAP_PERCENTAGE}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+
+				<Label text="Rounding Profile" />
+				<Input value="{context>/production_plant/ROUNDING_PROFILE}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+
+				
+				<!-- <Label text="Procurement Type" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/PROCUREMENT_TYPE}"
+					selectedKey="{context>/production_plant/PROCUREMENT_TYPE_TEXT}"
+					items="{
+						path: 'baseModel>/productionProcurementType',length : 10000,
+						sorter: { path: 'MaterialProcurementCatName' }
+					}">
+					<core:ListItem key="{baseModel>MaterialProcurementCatName}" text="{baseModel>MaterialProcurementCategory}" additionalText="{baseModel>MaterialProcurementCatName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/PROCUREMENT_TYPE_TEXT}"></Text> -->
+				
+
+				<Label text="Special Procurement Type" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/SPECIAL_PROCUREMENT_TYPE}"
+					selectedKey="{context>/production_plant/SPECIAL_PROCUREMENT_TYPE_TEXT}"
+					items="{
+						path: 'baseModel>/specialProcurementType',length : 10000,
+						sorter: { path: 'MaterialProcurementProfileName' }
+					}">
+					<core:ListItem key="{baseModel>MaterialProcurementProfileName}" text="{baseModel>MaterialProcurementProfile}" additionalText="{baseModel>MaterialProcurementProfileName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/SPECIAL_PROCUREMENT_TYPE_TEXT}"></Text>
+
+				<core:Title text="" />
+				<Label text="Indicator Backflush" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/INDICATOR_BACKFLUSH}"
+					selectedKey="{context>/production_plant/INDICATOR_BACKFLUSH_TEXT}"
+					items="{
+						path: 'baseModel>/backflush',length : 10000,
+						sorter: { path: 'Name' }
+					}">
+					<core:ListItem key="{baseModel>Name}" text="{baseModel>ProductComponentBackflushCode}" additionalText="{baseModel>Name}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/INDICATOR_BACKFLUSH_TEXT}"></Text>
+				<!-- <Input value="{context>/production_plant/INDICATOR_BACKFLUSH}" editable="{context>/PRODUCTION}" change="OnProduction"></Input> -->
+
+				<Label text="Default storage location for external procurement" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/STORAGE_LOCATION_FOR_EXTERNAL_PROC}"
+					selectedKey="{context>/production_plant/STORAGE_LOCATION_FOR_EXTERNAL_PROC_TEXT}"
+					items="{
+						path: 'baseModel>/defaulStorageLocation',length : 10000,
+						sorter: { path: 'StorageLocationName' }
+					}">
+					<core:ListItem key="{baseModel>StorageLocationName}" text="{baseModel>StorageLocation}" additionalText="{baseModel>StorageLocationName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/STORAGE_LOCATION_FOR_EXTERNAL_PROC_TEXT}"></Text>
+				<!-- <Input value="{context>/production_plant/STORAGE_LOCATION_FOR_EXTERNAL_PROC}" editable="{context>/PRODUCTION}" change="OnProduction"></Input> -->
+
+				<Label text="Production storage location" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/PROD_STORAGE_LOCATION}"
+					selectedKey="{context>/production_plant/PROD_STORAGE_LOCATION_TEXT}"
+					items="{
+						path: 'baseModel>/productionStorageLocation',length : 10000,
+						sorter: { path: 'StorageLocationName' }
+					}">
+					<core:ListItem key="{baseModel>StorageLocationName}" text="{baseModel>StorageLocation}" additionalText="{baseModel>StorageLocationName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/PROD_STORAGE_LOCATION_TEXT}"></Text>
+				
+
+				<Label text="Stock determination group" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/STOCK_DETERMINATION_GROUP}"
+					selectedKey="{context>/production_plant/STOCK_DETERMINATION_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/stockDeterminationGroup',length : 10000,
+						sorter: { path: 'StockDeterminationGroupText' }
+					}">
+					<core:ListItem key="{baseModel>StockDeterminationGroupText}" text="{baseModel>StockDeterminationGroup}" additionalText="{baseModel>StockDeterminationGroupText}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/STOCK_DETERMINATION_GROUP_TEXT}"></Text>
+
+				<Label text="Scheduling Margin Key" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					value="{context>/production_plant/SCHEDULING_MARGIN_KEY}"
+					items="{
+						path: 'baseModel>/schedulingMKey',length : 10000,
+						sorter: { path: 'SchedulingFloatProfile' }
+					}">
+					<core:ListItem  text="{baseModel>SchedulingFloatProfile}" />
+				</ComboBox>				
+
+				<Label text="Safety stock" />
+				<Input value="{context>/production_plant/SAFETY_STOCK}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+				
+
+				<Label text="Minimum Safety Stock" />
+				<Input value="{context>/production_plant/MINIMUM_SAFETY_STOCK}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+
+				<Label text="Safety time indicator" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/SAFETY_TIME_INDICATOR}"
+					selectedKey="{context>/production_plant/SAFETY_TIME_INDICATOR_TEXT}"
+					items="{
+						path: 'baseModel>/safetyTimeInd',length : 10000,
+						sorter: { path: 'ProdSafetyTimeMRPRelevanceName' }
+					}">
+					<core:ListItem key="{baseModel>ProdSafetyTimeMRPRelevanceName}" text="{baseModel>ProductSafetyTimeMRPRelevance}" additionalText="{baseModel>ProdSafetyTimeMRPRelevanceName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/SAFETY_TIME_INDICATOR_TEXT}"></Text>
+				
+				
+
+				<Label text="Planning Strategy Group" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/PLANNING_STRATEGY_GROUP}"
+					selectedKey="{context>/production_plant/PLANNING_STRATEGY_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/planningStatGroup',length : 10000,
+						sorter: { path: 'ProdSafetyTimeMRPRelevanceName' }
+					}">
+					<core:ListItem key="{baseModel>ProdSafetyTimeMRPRelevanceName}" text="{baseModel>ProductSafetyTimeMRPRelevance}" additionalText="{baseModel>ProdSafetyTimeMRPRelevanceName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/PLANNING_STRATEGY_GROUP_TEXT}"></Text>				
+
+				<Label text="Checking Group for Availability Check" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/CHECK_GROUP_FOR_AVAILABILTIY_CHECK}"
+					selectedKey="{context>/production_plant/CHECK_GROUP_FOR_AVAILABILTIY_CHECK_TEXT}"
+					items="{
+						path: 'baseModel>/checkGroupAvl',length : 10000,
+						sorter: { path: 'ATPCheckingGroupDescription' }
+					}">
+					<core:ListItem key="{baseModel>ATPCheckingGroupDescription}" text="{baseModel>ATPCheckingGroup}" additionalText="{baseModel>ATPCheckingGroupDescription}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/CHECK_GROUP_FOR_AVAILABILTIY_CHECK_TEXT}"></Text>
+
+				<Label text="Ind. for individual and coll. Reqmts" />
+				<Input value="{context>/production_plant/DEPENDENT_REQUIREMENT_FOR_INDIVIDUAL}" editable="{context>/PRODUCTION}" change="OnProduction"></Input>
+				
+
+				<Label text="Repetitive Manufacturing Allowed" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onBooleanValueChange"
+					selectedKey="{context>/production_plant/REPETATIVE_MANUFACTURING_ALLOWED}">
+					<core:ListItem key="true" text="Yes" />
+					<core:ListItem key="false" text="No" />
+
+				</ComboBox>
+			
+				<Label text="Repetitive Manufacturing Profile" />
+				<ComboBox
+					editable="{context>/PRODUCTION}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/production_plant/REPETATIVE_MANUFACTURING_PROFILE}"
+					selectedKey="{context>/production_plant/REPETATIVE_MANUFACTURING_PROFILE_TEXT}"
+					items="{
+						path: 'baseModel>/repetativeMProfile',length : 10000,
+						sorter: { path: 'RepetitiveMfgProfileName' }
+					}">
+					<core:ListItem key="{baseModel>RepetitiveMfgProfileName}" text="{baseModel>RepetitiveManufacturingProfile}" additionalText="{baseModel>RepetitiveMfgProfileName}"/>
+				</ComboBox>
+				<Text text="{context>/production_plant/REPETATIVE_MANUFACTURING_PROFILE_TEXT}"></Text>
+				
+				</f:content>
+		</f:SimpleForm>
+  
+    </VBox>
+</core:FragmentDefinition>

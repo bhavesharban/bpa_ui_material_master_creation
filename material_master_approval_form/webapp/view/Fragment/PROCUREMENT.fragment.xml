@@ -1,0 +1,172 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core"
+	xmlns:f="sap.ui.layout.form"
+		xmlns:l="sap.ui.layout">
+		 <VBox>
+		<f:SimpleForm id="procurmenttype"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title=""
+			labelSpanXL="4"
+			labelSpanL="3"
+			labelSpanM="4"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="0"
+			emptySpanL="4"
+			emptySpanM="0"
+			emptySpanS="0"
+			columnsXL="2"
+			columnsL="2"
+			columnsM="2"
+			singleContainerFullSize="false" >
+			<f:content>
+				<core:Title text="" />
+				<Label text="Purchasing Group" required="true"/>
+				
+				<ComboBox
+					editable="{context>/PROCUREMENT}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/procurement/PURCHASING_GROUP}"
+					selectedKey="{context>/procurement/PURCHASING_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/pgName',length : 10000,
+						sorter: { path: 'PurchasingGroupName' }
+					}">
+					<core:ListItem key="{baseModel>PurchasingGroupName}" text="{baseModel>PurchasingGroup}" additionalText="{baseModel>PurchasingGroupName}"/>
+				</ComboBox>
+				<Text text="{context>/procurement/PURCHASING_GROUP_TEXT}"></Text>
+				<!-- <Input value="{context>/procurement/PURCHASING_GROUP}" editable="{context>/PROCUREMENT}" change="procurementChange"/> -->
+
+				<Label text="Purchasing Unit of Measure" />
+				<ComboBox
+					editable="{context>/PROCUREMENT}"
+					 change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/procurement/PO_UNIT_OF_MEASURE}"
+					selectedKey="{context>/procurement/PO_UNIT_OF_MEASURE_TEXT}"
+					items="{
+						path: 'baseModel>/unitMeasure',length : 10000,
+						sorter: { path: 'UnitOfMeasureLongName' }
+					}">
+					<core:ListItem key="{baseModel>UnitOfMeasureLongName}" text="{baseModel>UnitOfMeasure}" additionalText="{baseModel>UnitOfMeasureLongName}"/>
+				</ComboBox>
+				<Text text="{context>/procurement/PO_UNIT_OF_MEASURE_TEXT}"></Text>
+				<!-- <Input value="{context>/procurement/PO_UNIT_OF_MEASURE}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input> -->
+				
+				<Label text="Purchasing Value Key" />
+				<ComboBox
+					editable="{context>/PROCUREMENT}"
+					change="onChange"
+					value="{context>/procurement/PURCHASING_VALUE_KEY}"
+					items="{
+						path: 'baseModel>/proccesingValue',length : 10000,
+						sorter: { path: 'PurchasingValueKey' }
+					}">
+					<core:ListItem  text="{baseModel>PurchasingValueKey}" />
+				</ComboBox>
+				
+				<Label text="GR Processing Time(Days)"/>
+				<Input value="{context>/procurement/GOOD_RECIEPT_PROCESSING_TIME}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+
+				<Label text="Automatic PO Allowed"/>
+				<ComboBox
+					editable="{context>/PROCUREMENT}"
+					change="onBooleanValueChange"
+					selectedKey="{context>/procurement/AUTOMATIC_PO_ALLOWED}">
+					<core:ListItem key="true" text="Yes" />
+					<core:ListItem key="false" text="No" />
+
+				</ComboBox>
+				<!-- <Input value="{context>/procurement/AUTOMATIC_PO_ALLOWED}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input> -->
+
+				<Label text="Alternative UOM To Stockkeeping"/>
+				<ComboBox
+					editable="{context>/PROCUREMENT}"
+					 change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/procurement/ALTERNATIVE_UOM_TO_STOCKKEEPING}"
+					selectedKey="{context>/procurement/ALTERNATIVE_UOM_TO_STOCKKEEPING_TEXT}"
+					items="{
+						path: 'baseModel>/alternativeUnitMeasure',length : 10000,
+						sorter: { path: 'UnitOfMeasureLongName' }
+					}">
+					<core:ListItem key="{baseModel>UnitOfMeasureLongName}" text="{baseModel>UnitOfMeasure}" additionalText="{baseModel>UnitOfMeasureLongName}"/>
+				</ComboBox>
+				<Text text="{context>/procurement/ALTERNATIVE_UOM_TO_STOCKKEEPING_TEXT}"></Text>
+
+				<Label text="Denominator Conversion To BUOM"/>
+				<Input value="{context>/procurement/DENOMINATOR_CONVERSION_TO_BUOM}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+
+				<Label text="Numerator Conversion To BUOM"/>
+				<Input value="{context>/procurement/NUMERATOR_CONVERSION_TO_BUOM}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+
+				<core:Title text="" />
+				<Label text="Length UOM"/>
+				<Input value="{context>/procurement/LENGTH_UOM}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+
+				<Label text="Width UOM"/>
+				<Input value="{context>/procurement/WIDTH_UOM}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+
+				<Label text="Height UOM"/>
+				<Input value="{context>/procurement/HEIGHT_UOM}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+
+				<Label text="Unit of Dimension LWM"/>
+				<Input value="{context>/procurement/UNIT_OF_DIMENSION_LWM}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+
+				<Label text="Volume UOM"/>
+				<Input value="{context>/procurement/VOLUME_UOM}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+
+				<Label text="Volume Unit UOM"/>
+				<ComboBox
+					editable="{context>/PROCUREMENT}"
+					 change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/procurement/VOLUME_UNIT_UOM}"
+					selectedKey="{context>/procurement/VOLUME_UNIT_UOM_TEXT}"
+					items="{
+						path: 'baseModel>/volumeUnitMeasure',length : 10000,
+						sorter: { path: 'UnitOfMeasureLongName' }
+					}">
+					<core:ListItem key="{baseModel>UnitOfMeasureLongName}" text="{baseModel>UnitOfMeasure}" additionalText="{baseModel>UnitOfMeasureLongName}"/>
+				</ComboBox>
+				<Text text="{context>/procurement/VOLUME_UNIT_UOM_TEXT}"></Text>
+				
+				
+				<Label text="Gross Weight UOM"/>
+				<Input value="{context>/procurement/GROSS_WEIGHT_UOM}" editable="{context>/PROCUREMENT}" change="procurementChange"></Input>
+				
+				<Label text="Weight Unit UOM"/>
+				<ComboBox
+					editable="{context>/PROCUREMENT}"
+					 change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/procurement/WEIGHT_UNIT_UOM}"
+					selectedKey="{context>/procurement/WEIGHT_UNIT_UOM_TEXT}"
+					items="{
+						path: 'baseModel>/weightUnitMeasure',length : 10000,
+						sorter: { path: 'UnitOfMeasureLongName' }
+					}">
+					<core:ListItem key="{baseModel>UnitOfMeasureLongName}" text="{baseModel>UnitOfMeasure}" additionalText="{baseModel>UnitOfMeasureLongName}"/>
+				</ComboBox>
+				<Text text="{context>/procurement/WEIGHT_UNIT_UOM_TEXT}"></Text>
+				
+
+
+				
+				</f:content>
+				
+		</f:SimpleForm>
+		   
+    </VBox>
+            
+       
+    
+</core:FragmentDefinition>

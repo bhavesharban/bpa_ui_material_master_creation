@@ -1,0 +1,37 @@
+<mvc:View controllerName="com.ibs.materialmastercreationforms.controller.MyTaskUI"  xmlns="sap.uxap"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:layout="sap.ui.layout"  
+     xmlns:l="sap.ui.layout.form"
+    xmlns:m="sap.m">
+    
+    <m:Page id="page" showHeader="false" title="{i18n>title}">
+        <m:content>
+            <ObjectPageLayout id="objectPageLayout" >  
+                <headerTitle>
+                    <ObjectPageHeader objectTitle="Material Creation - {context>/request_no}" />
+		        </headerTitle>
+                <headerContent>
+                    <layout:VerticalLayout class="header">
+                        <layout:HorizontalLayout allowWrapping="true">
+        
+                            <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                <m:ObjectStatus text="Request Creation Date"/>
+                                <m:ObjectStatus class="sapUiTinyMarginTop" text="{path:'baseModel>/reqDate',formatter:'.formatter.formatDate'}"/>
+                            </layout:VerticalLayout>
+                            <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                <m:ObjectStatus text="Created By"/>
+                                <m:ObjectStatus text="{path:'baseModel>/createdUser'}" class="sapUiTinyMarginTop"/>
+                            </layout:VerticalLayout>
+                            <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                <m:ObjectStatus text="Status" />
+                                <m:ObjectStatus text="Pending for {path:'context>/levels/LEVEL_NAME',formatter:'.formatter.getLevelName'} Data" state="Information" class="sapUiTinyMarginTop"/>
+                            </layout:VerticalLayout>
+                        </layout:HorizontalLayout>
+                    </layout:VerticalLayout>
+                </headerContent>
+            </ObjectPageLayout>
+        </m:content>
+       
+    </m:Page>
+</mvc:View>

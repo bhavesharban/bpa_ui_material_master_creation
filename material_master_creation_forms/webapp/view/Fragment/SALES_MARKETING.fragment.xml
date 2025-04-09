@@ -1,0 +1,344 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:l="sap.ui.layout" xmlns:m="sap.uxap">
+    
+	<VBox>
+		<f:SimpleForm id="sales"
+			editable="true"
+		    layout="ResponsiveGridLayout"
+			title=""
+			labelSpanXL="4"
+			labelSpanL="3"
+			labelSpanM="4"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="0"
+			emptySpanL="4"
+			emptySpanM="0"
+			emptySpanS="0"
+			columnsXL="2"
+			columnsL="2"
+			columnsM="2"
+			singleContainerFullSize="false" >
+			<f:content>
+				<core:Title text="" />
+				<Label text="Sales Organization" required="true"/>
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onSalesOrgChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/SALES_ORGANIZATION}"
+					selectedKey="{context>/sales_marketing/SALES_ORGANIZATION_TEXT}"
+				
+					items="{
+						path: 'baseModel>/salesOrganiztion',length : 10000,
+						sorter: { path: 'SalesOrganizationName' }
+					}">
+					<core:ListItem key="{baseModel>SalesOrganizationName}" text="{baseModel>SalesOrganization}" additionalText="{baseModel>SalesOrganizationName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/SALES_ORGANIZATION_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/SALES_ORGANIZATION}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"/> -->
+
+				<Label text="Distribution Channel" required="true"/>
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/DISTRIBUTION_CHANNEL}"
+					selectedKey="{context>/sales_marketing/DISTRIBUTION_CHANNEL_TEXT}"
+					items="{
+						path: 'baseModel>/distributionChannel',length : 10000,
+						sorter: { path: 'DistributionChannelName' }
+					}">
+					<core:ListItem key="{baseModel>DistributionChannelName}" text="{baseModel>DistributionChannel}" additionalText="{baseModel>DistributionChannelName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/DISTRIBUTION_CHANNEL_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/DISTRIBUTION_CHANNEL}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Sales Unit" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/SALES_UNIT}"
+					selectedKey="{context>/sales_marketing/SALES_UNIT_TEXT}"
+					items="{
+						path: 'baseModel>/salesUnitMeasure',length : 10000,
+						sorter: { path: 'UnitOfMeasureLongName' }
+					}">
+					<core:ListItem key="{baseModel>UnitOfMeasureLongName}" text="{baseModel>UnitOfMeasure}" additionalText="{baseModel>UnitOfMeasureLongName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/SALES_UNIT_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/SALES_UNIT}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Delivering Plant" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/DELIVERING_PLANT}"
+					selectedKey="{context>/sales_marketing/DELIVERING_PLANT_TEXT}"
+					items="{
+						path: 'baseModel>/plantModel',length : 10000,
+						sorter: { path: 'PlantName' }
+					}">
+					<core:ListItem key="{baseModel>PlantName}" text="{baseModel>ValuationArea}" additionalText="{baseModel>PlantName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/DELIVERING_PLANT_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/DELIVERING_PLANT}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Cash Discount Indicator" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onBooleanValueChange"
+					selectedKey="{context>/sales_marketing/CASH_DISCOUNT_INDICATOR}">
+					<core:ListItem key="true" text="Yes" />
+					<core:ListItem key="false" text="No" />
+
+				</ComboBox>
+
+				<Label text="Min Order Quantity BUOM" />
+				<Input value="{context>/sales_marketing/MIN_ORDER_QUANTITY_BUOM}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input>
+
+				<Label text="Min Delivery Quantity" />
+				<Input value="{context>/sales_marketing/MIN_DELIVERY_QUANTITY}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input>
+
+				<Label text="Delivery Unit" />
+				<Input value="{context>/sales_marketing/DELIVERY_UNIT}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input>
+
+				<Label text="Unit of measure for delivery unit" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/UOM_DELIVERY_UNIT}"
+					selectedKey="{context>/sales_marketing/UOM_DELIVERY_UNIT_TEXT}"
+					items="{
+						path: 'baseModel>/deliveryUnitMeasure',length : 10000,
+						sorter: { path: 'UnitOfMeasureLongName' }
+					}">
+					<core:ListItem key="{baseModel>UnitOfMeasureLongName}" text="{baseModel>UnitOfMeasure}" additionalText="{baseModel>UnitOfMeasureLongName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/UOM_DELIVERY_UNIT_TEXT}"></Text>
+				
+				<Label text="Material Statistic Group" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/MATERIAL_STATISTIC_GROUP}"
+					selectedKey="{context>/sales_marketing/MATERIAL_STATISTIC_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/materialstatistics',length : 10000,
+						sorter: { path: 'MaterialStatisticsGroupDesc' }
+					}">
+					<core:ListItem key="{baseModel>MaterialStatisticsGroupDesc}" text="{baseModel>MaterialStatisticsGroup}" additionalText="{baseModel>MaterialStatisticsGroupDesc}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/MATERIAL_STATISTIC_GROUP_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/MATERIAL_STATISTIC_GROUP}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Item Category Group" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/ITEM_CATEGORY_GROUP}"
+					selectedKey="{context>/sales_marketing/ITEM_CATEGORY_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/genItemCatModel',length : 10000,
+						sorter: { path: 'ItemCategoryGroupName' }
+					}">
+					<core:ListItem key="{baseModel>ItemCategoryGroupName}" text="{baseModel>ItemCategoryGroup}" additionalText="{baseModel>ItemCategoryGroupName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/ITEM_CATEGORY_GROUP_TEXT}"></Text>
+
+				<core:Title text="" />
+				<Label text="Pricing Reference Material" />
+				<Input value="{context>/sales_marketing/PRICING_REFERENCE_MATERIAL}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input>
+
+				<Label text="Material Price Group" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/MATERIAL_PRICE_GROUP}"
+					selectedKey="{context>/sales_marketing/MATERIAL_PRICE_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/materialPricing',length : 10000,
+						sorter: { path: 'MaterialPricingGroupName' }
+					}">
+					<core:ListItem key="{baseModel>MaterialPricingGroupName}" text="{baseModel>MaterialPricingGroup}" additionalText="{baseModel>MaterialPricingGroupName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/MATERIAL_PRICE_GROUP_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/MATERIAL_PRICE_GROUP}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Account Assignment Group" required="true"/>
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/ACCOUNT_ASSIGNMENT_GROUP}"
+					selectedKey="{context>/sales_marketing/ACCOUNT_ASSIGNMENT_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/accountAssignmentGroup',length : 10000,
+						sorter: { path: 'MatlAccountAssignmentGroupName' }
+					}">
+					<core:ListItem key="{baseModel>MatlAccountAssignmentGroupName}" text="{baseModel>MatlAccountAssignmentGroup}" additionalText="{baseModel>MatlAccountAssignmentGroupName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/ACCOUNT_ASSIGNMENT_GROUP_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/ACCOUNT_ASSIGNMENT_GROUP}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Commission Group" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/COMMISSION_GROUP}"
+					selectedKey="{context>/sales_marketing/COMMISSION_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/commisionGroup',length : 10000,
+						sorter: { path: 'MaterialCommissionGroupName' }
+					}">
+					<core:ListItem key="{baseModel>MaterialCommissionGroupName}" text="{baseModel>MaterialCommissionGroup}" additionalText="{baseModel>MaterialCommissionGroupName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/COMMISSION_GROUP_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/COMMISSION_GROUP}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Material Group 1" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/MATERIAL_GROUP_1}"
+					selectedKey="{context>/sales_marketing/MATERIAL_GROUP_1_TEXT}"
+					items="{
+						path: 'baseModel>/materialGroup1',length : 10000,
+						sorter: { path: 'AdditionalMaterialGroup1Name' }
+					}">
+					<core:ListItem key="{baseModel>AdditionalMaterialGroup1Name}" text="{baseModel>AdditionalMaterialGroup1}" additionalText="{baseModel>AdditionalMaterialGroup1Name}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/MATERIAL_GROUP_1_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/MATERIAL_GROUP_1}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Material Group 2" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/MATERIAL_GROUP_2}"
+					selectedKey="{context>/sales_marketing/MATERIAL_GROUP_2_TEXT}"
+					items="{
+						path: 'baseModel>/materialGroup2',length : 10000,
+						sorter: { path: 'AdditionalMaterialGroup2Name' }
+					}">
+					<core:ListItem key="{baseModel>AdditionalMaterialGroup2Name}" text="{baseModel>AdditionalMaterialGroup2}" additionalText="{baseModel>AdditionalMaterialGroup2Name}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/MATERIAL_GROUP_2_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/MATERIAL_GROUP_2}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Material Group 3" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/MATERIAL_GROUP_3}"
+					selectedKey="{context>/sales_marketing/MATERIAL_GROUP_3_TEXT}"
+					items="{
+						path: 'baseModel>/materialGroup3',length : 10000,
+						sorter: { path: 'AdditionalMaterialGroup3Name' }
+					}">
+					<core:ListItem key="{baseModel>AdditionalMaterialGroup3Name}" text="{baseModel>AdditionalMaterialGroup3}" additionalText="{baseModel>AdditionalMaterialGroup3Name}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/MATERIAL_GROUP_3_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/MATERIAL_GROUP_3}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Material Group 4" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/MATERIAL_GROUP_4}"
+					selectedKey="{context>/sales_marketing/MATERIAL_GROUP_4_TEXT}"
+					items="{
+						path: 'baseModel>/materialGroup4',length : 10000,
+						sorter: { path: 'AdditionalMaterialGroup4Name' }
+					}">
+					<core:ListItem key="{baseModel>AdditionalMaterialGroup4Name}" text="{baseModel>AdditionalMaterialGroup4}" additionalText="{baseModel>AdditionalMaterialGroup4Name}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/MATERIAL_GROUP_4_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/MATERIAL_GROUP_4}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Material Group 5" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/MATERIAL_GROUP_5}"
+					selectedKey="{context>/sales_marketing/MATERIAL_GROUP_5_TEXT}"
+					items="{
+						path: 'baseModel>/materialGroup5',length : 10000,
+						sorter: { path: 'AdditionalMaterialGroup5Name' }
+					}">
+					<core:ListItem key="{baseModel>AdditionalMaterialGroup5Name}" text="{baseModel>AdditionalMaterialGroup5}" additionalText="{baseModel>AdditionalMaterialGroup5Name}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/MATERIAL_GROUP_5_TEXT}"></Text>
+				
+
+				<Label text="Transportation Group" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/TRANSPORTATION_GROUP}"
+					selectedKey="{context>/sales_marketing/TRANSPORTATION_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/transportationGroup',length : 10000,
+						sorter: { path: 'TransportationGroupName' }
+					}">
+					<core:ListItem key="{baseModel>TransportationGroupName}" text="{baseModel>TransportationGroup}" additionalText="{baseModel>TransportationGroupName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/TRANSPORTATION_GROUP_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/TRANSPORTATION_GROUP}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+				<Label text="Loading Group" />
+				<ComboBox
+					editable="{context>/SALES_MARKETING}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/sales_marketing/LOADING_GROUP}"
+					selectedKey="{context>/sales_marketing/LOADING_GROUP_TEXT}"
+					items="{
+						path: 'baseModel>/loadingGroup',length : 10000,
+						sorter: { path: 'LoadingGroupName' }
+					}">
+					<core:ListItem key="{baseModel>LoadingGroupName}" text="{baseModel>LoadingGroup}" additionalText="{baseModel>LoadingGroupName}"/>
+				</ComboBox>
+				<Text text="{context>/sales_marketing/LOADING_GROUP_TEXT}"></Text>
+				<!-- <Input value="{context>/sales_marketing/LOADING_GROUP}" editable="{context>/SALES_MARKETING}" change="onSalesMarketingFieldChange"></Input> -->
+
+
+				
+			</f:content>
+		</f:SimpleForm>
+    </VBox>
+	
+</core:FragmentDefinition>

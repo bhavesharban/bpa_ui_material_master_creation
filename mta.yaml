@@ -1,0 +1,120 @@
+_schema-version: "3.2"
+ID: Material_Master_Process
+version: 0.0.1
+modules:
+- name: Material_Master_Process-destination-content
+  type: com.sap.application.content
+  requires:
+  - name: Material_Master_Process-destination-service
+    parameters:
+      content-target: true
+  - name: Material_Master_Process_html_repo_host
+    parameters:
+      service-key:
+        name: Material_Master_Process_html_repo_host-key
+  - name: uaa_Material_Master_Process
+    parameters:
+      service-key:
+        name: uaa_Material_Master_Process-key
+  parameters:
+    content:
+      subaccount:
+        destinations:
+        - Name: Material_Master_Creation_App_Material_Master_Process_html_repo_host
+          ServiceInstanceName: Material_Master_Process-html5-app-host-service
+          ServiceKeyName: Material_Master_Process_html_repo_host-key
+          sap.cloud.service: Material_Master_Creation_App
+        - Authentication: OAuth2UserTokenExchange
+          Name: Material_Master_Creation_App_uaa_Material_Master_Process
+          ServiceInstanceName: Material_Master_Process-xsuaa-service
+          ServiceKeyName: uaa_Material_Master_Process-key
+          sap.cloud.service: Material_Master_Creation_App
+        existing_destinations_policy: update
+  build-parameters:
+    no-source: true
+- name: Material_Master_Process-app-content
+  type: com.sap.application.content
+  path: .
+  requires:
+  - name: Material_Master_Process_html_repo_host
+    parameters:
+      content-target: true
+  build-parameters:
+    build-result: resources
+    requires:
+    - artifacts:
+      - comibsmaterialmastercreation.zip
+      name: comibsmaterialmastercreation
+      target-path: resources/
+    - artifacts:
+      - comibsmaterialmastercreationforms.zip
+      name: comibsmaterialmastercreationforms
+      target-path: resources/
+    - artifacts:
+      - comibsmaterialmasterapprovalform.zip
+      name: comibsmaterialmasterapprovalform
+      target-path: resources/
+- name: comibsmaterialmastercreation
+  type: html5
+  path: material_master_creation
+  build-parameters:
+    build-result: dist
+    builder: custom
+    commands:
+    - npm install
+    - npm run build:cf
+    supported-platforms: []
+- name: comibsmaterialmastercreationforms
+  type: html5
+  path: material_master_creation_forms
+  build-parameters:
+    build-result: dist
+    builder: custom
+    commands:
+    - npm install
+    - npm run build:cf
+    supported-platforms: []
+- name: comibsmaterialmasterapprovalform
+  type: html5
+  path: material_master_approval_form
+  build-parameters:
+    build-result: dist
+    builder: custom
+    commands:
+    - npm install
+    - npm run build:cf
+    supported-platforms: []
+resources:
+- name: Material_Master_Process-destination-service
+  type: org.cloudfoundry.managed-service
+  parameters:
+    config:
+      HTML5Runtime_enabled: true
+      init_data:
+        subaccount:
+          destinations:
+          - Authentication: NoAuthentication
+            Name: ui5
+            ProxyType: Internet
+            Type: HTTP
+            URL: https://ui5.sap.com
+          existing_destinations_policy: update
+      version: 1.0.0
+    service: destination
+    service-name: Material_Master_Process-destination-service
+    service-plan: lite
+- name: Material_Master_Process_html_repo_host
+  type: org.cloudfoundry.managed-service
+  parameters:
+    service: html5-apps-repo
+    service-name: Material_Master_Process-html5-app-host-service
+    service-plan: app-host
+- name: uaa_Material_Master_Process
+  type: org.cloudfoundry.managed-service
+  parameters:
+    path: ./xs-security.json
+    service: xsuaa
+    service-name: Material_Master_Process-xsuaa-service
+    service-plan: application
+parameters:
+  deploy_mode: html5-repo

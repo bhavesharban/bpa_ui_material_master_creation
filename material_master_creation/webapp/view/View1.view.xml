@@ -1,0 +1,331 @@
+<mvc:View controllerName="com.ibs.materialmastercreation.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns:core="sap.ui.core"
+    xmlns="sap.m" xmlns:layout="sap.ui.layout" xmlns:uxap="sap.uxap" xmlns:suite="sap.suite.ui.commons" xmlns:f="sap.ui.layout.form">
+    <SplitApp
+		id="SplitApp"
+		initialDetail="detail"
+		initialMaster="master">
+		<detailPages>
+			<Page
+				id="detail"
+				title="Detail 1"
+				backgroundDesign= "Solid" showHeader="false">
+                <uxap:ObjectPageHeader objectTitle="Material Creation - {context>/request_no}">
+                    <uxap:actions>
+                        <Button text="Show Log" id="showLogButton" press="onShowLog" visible="true"/>
+                        <Button text="Hide Log" id="hideLogButton" press="onHideLog" visible="false"/>
+                    </uxap:actions>
+                </uxap:ObjectPageHeader>
+
+                <layout:DynamicSideContent
+                    id="DynamicSideContent"
+                    class="sapUiDSCExplored sapUiContentPadding"
+                    containerQuery="true"
+                    sideContentVisibility="NeverShow">
+                    <layout:sideContent>
+                        <Toolbar>
+                            <Title text="Workflow Log"/>
+                            <ToolbarSpacer/>
+                        </Toolbar>
+                        <layout:VerticalLayout width="100%">
+                            <suite:Timeline id="idCombinedTimeline" enableScroll="false" showHeaderBar="false" enableDoubleSided="false" sortOldestFirst="true" content="{logModel>/}">
+                                <suite:content>
+                                    <suite:TimelineItem
+                                        title="{logModel>subject}"
+                                        text="{path: 'logModel>status', formatter: '.formatter.statusModify'}"
+                                        dateTime="{logModel>startedAt}"
+                                        userName="{logModel>processor}"
+                                        userPicture="sap-icon://person-placeholder">
+                                    </suite:TimelineItem>
+                                </suite:content>
+                            </suite:Timeline>
+                        </layout:VerticalLayout>
+                    </layout:sideContent>
+                    <layout:mainContent>      
+                        <uxap:ObjectPageLayout id="objectPageLayout" >  
+                           
+                            <uxap:headerContent>
+                                <layout:VerticalLayout class="header">
+                                    <layout:HorizontalLayout allowWrapping="true">
+                                        <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                            <Avatar class="sapUiSmallMarginEnd" src="sap-icon://add-product" displaySize="S"/>
+                                        </layout:VerticalLayout>
+                                        <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                            <ObjectStatus text="Request Creation Date"/>
+                                            <ObjectStatus class="sapUiTinyMarginTop" text="{path:'baseModel>/reqDate',formatter:'.formatter.formatDate'}"/>
+                                        </layout:VerticalLayout>
+                                        <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                            <ObjectStatus text="Created By"/>
+                                            <ObjectStatus text="{path:'baseModel>/createdUser'}" class="sapUiTinyMarginTop"/>
+                                        </layout:VerticalLayout>
+                                        <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                            <ObjectStatus text="Status" />
+                                            <ObjectStatus text="Pending for {path:'context>/levels/LEVEL_NAME',formatter:'.formatter.getLevelName'}" state="Information" class="sapUiTinyMarginTop"/>
+                                        </layout:VerticalLayout>
+                                    </layout:HorizontalLayout>
+                                </layout:VerticalLayout>
+                            </uxap:headerContent>
+                        </uxap:ObjectPageLayout>
+                
+
+                    </layout:mainContent>
+                </layout:DynamicSideContent>
+			</Page>
+			<Page 
+                id="detail2"
+				title="Detail Detail"
+				backgroundDesign= "Solid" showHeader="false">
+                <content>
+	                <uxap:ObjectPageLayout upperCaseAnchorBar="false">
+                        <uxap:headerTitle>
+                            <uxap:ObjectPageHeader objectTitle="Material Master Creation"></uxap:ObjectPageHeader>
+                        </uxap:headerTitle>
+                        <uxap:sections>
+                            <uxap:ObjectPageSection titleUppercase="false" title="Material Master Creation" titleLevel="H6" showTitle="false">
+                                <uxap:subSections>
+                                    <uxap:ObjectPageSubSection>
+                                        <uxap:blocks>
+										<VBox class="sapUiSmallMargin">
+                                            <MessageStrip
+                                                id="messageStrip"
+                                                    text="{/error}"
+                                                    type="Error"
+                                                    enableFormattedText="true"
+                                                    showIcon="true"
+                                                    visible="false"
+                                                    showCloseButton="true"
+                                                    class="sapUiMediumMarginBottom">
+                                                </MessageStrip>
+                                                                            
+                                            
+                                            <f:SimpleForm id="SimpleFormChange480_Trial"
+                                                editable="true"
+                                                layout="ResponsiveGridLayout"
+                                                title="Initiator"
+                                                labelSpanXL="4"
+                                                labelSpanL="3"
+                                                labelSpanM="4"
+                                                labelSpanS="12"
+                                                adjustLabelSpan="false"
+                                                emptySpanXL="0"
+                                                emptySpanL="4"
+                                                emptySpanM="0"
+                                                emptySpanS="0"
+                                                columnsXL="2"
+                                                columnsL="2"
+                                                columnsM="2"
+                                                singleContainerFullSize="false" >
+                                                <f:content>
+                                                    <core:Title text="" />
+                                                    <Label text="Material Type" design="Bold" required="true"/>
+                                                    <ComboBox
+                                                        
+                                                        id="materialtype"
+                                                        change="onChange"
+                                                        showSecondaryValues= "true"
+                                                        filterSecondaryValues= "true"
+                                                        selectedKey="{baseModel>/MaterialTypeName}"
+                                                        items="{
+                                                            path: 'baseModel>/materialTypeModel',length : 10000,
+                                                            sorter: { path: 'MaterialTypeName' }
+                                                        }">
+                                                        <core:ListItem key="{baseModel>MaterialTypeName}" text="{baseModel>MaterialType}" additionalText="{baseModel>MaterialTypeName}"/>
+                                                    </ComboBox>
+                                                    <Text text="{baseModel>/MaterialTypeName}" id="Mdescription">
+                                                        
+                                                    </Text>
+
+                                                    <Label text="Company" design="Bold" required="true"/>
+                                                            <ComboBox
+                                                                id="company"
+                                                                filterSecondaryValues= "true"
+                                                                change="onCompanyChange"
+                                                                showSecondaryValues= "true"
+                                                                selectedKey="{baseModel>/CompanyCodeName}"
+                                                                items="{
+                                                                path: 'baseModel>/companyModel',length : 10000,
+                                                            sorter: { path: 'CompanyCodeName'}
+                                                                }">
+                                                            <core:ListItem key="{baseModel>CompanyCodeName}" text="{baseModel>CompanyCode}" additionalText="{baseModel>CompanyCodeName}"/>
+                                                            </ComboBox>
+                                                            <Text text="{baseModel>/CompanyCodeName}" id="companydesc">
+                                                    
+                                                        </Text>
+
+                                                    <Label text="Plant" design="Bold" required="true"/>
+                                                    <ComboBox
+                                                        id="plantInput"
+                                                        change="onPlantChange" 
+                                                        showSecondaryValues= "true"
+                                                        filterSecondaryValues= "true"
+                                                        editable="{baseModel>/Plant}"
+                                                        selectedKey="{baseModel>/PlantName}"
+                                                        items="{
+                                                            path: 'baseModel>/plantModel',length : 10000,
+                                                            sorter: { path: 'PlantName' }
+                                                        }">
+                                                        <core:ListItem key="{baseModel>PlantName}" text="{baseModel>ValuationArea}" additionalText="{baseModel>PlantName}"/>
+                                                    </ComboBox>
+                                                            <Text text="{baseModel>/PlantName}" id="plantdesc">
+                                                        
+                                                    </Text>
+                                                    
+
+                                                    
+                                                    <Label text="Material Group" design="Bold" required="true"/>
+                                                    <ComboBox
+                                                                    change="onChange"
+                                                                    filterSecondaryValues= "true"
+                                                                    id="Mategrouprial"
+                                                                    required="true"
+                                                                    editable="{baseModel>/common}"
+                                                                    selectedKey="{baseModel>/MaterialGroupText}"
+                                                                    showSecondaryValues= "true"
+                                                                    
+                                                                    items="{
+                                                                    path: 'baseModel>/materialGroupModel',length : 10000,
+                                                                sorter: { path: 'MaterialGroupText' }
+                                                                    }">
+                                                            <core:ListItem key="{baseModel>MaterialGroupText}" text="{baseModel>MaterialGroup}" additionalText="{baseModel>MaterialGroupText}"/>
+                                                            </ComboBox>
+                                                            <Text text="{baseModel>/MaterialGroupText}" id="grouptextdesc">
+                                                            
+                                                            </Text>
+                                                
+                                                    <Label text="Material Description" design="Bold"/>
+                                                    <Input id="materialdescription"  editable="{baseModel>/common}" placeholder="" valueState="{/RequesterDetails/RequesterEmailState}" liveChange="Onlivechange"/>
+                                                    
+
+                                                    <core:Title text="" />
+                                                    <Label text="Unit Of Measure" design="Bold" required="true"/>
+                                                            <ComboBox
+                                                                    change="onChange"
+                                                                    filterSecondaryValues= "true"
+                                                                    id="basemeasure"
+                                                                    required="true"
+                                                                    selectedKey="{baseModel>/UnitOfMeasureLongName}"
+                                                                    editable="{baseModel>/common}"
+                                                                    showSecondaryValues= "true"
+                                                                    width="300px"
+                                                                    items="{
+                                                                    path: 'baseModel>/unitOfMeasureModel',length : 10000,
+                                                                sorter: { path: 'UnitOfMeasureLongName' }
+                                                                    }">
+                                                            <core:ListItem key="{baseModel>UnitOfMeasureLongName}" text="{baseModel>UnitOfMeasure}" additionalText="{baseModel>UnitOfMeasureLongName}"/>
+                                                            </ComboBox>
+                                                                <Text text="{baseModel>/UnitOfMeasureLongName}" id="unitofmeasuredesc">
+                                                        
+                                                    </Text>
+                                                            <Label text="Division" design="Bold" required="true"></Label>
+                                                            <ComboBox
+                                                                    change="onChange"
+                                                                    id="division"
+                                                                    selectedKey="{baseModel>/DivisionName}"
+                                                                    filterSecondaryValues= "true"
+                                                                    required="true"
+                                                                    editable="{baseModel>/common}"
+                                                                    showSecondaryValues= "true"
+                                                                    width="250px"
+                                                                    items="{
+                                                                    path: 'baseModel>/divisionModel',length : 10000,
+                                                                sorter: { path: 'Division' }
+                                                                    }">
+                                                            <core:ListItem key="{baseModel>DivisionName}" text="{baseModel>Division}" additionalText="{baseModel>DivisionName}"/>
+                                                            </ComboBox>
+                                                            <Text text="{baseModel>/DivisionName}" id="divisiondesc">
+                                                            
+                                                            </Text>
+
+                                                    <Label text="Category" design="Bold"/>
+                                                    <Input  id="dimension"  placeholder="" valueState="{/RequesterDetails/RequesterEmailState}"   editable="{baseModel>/common}" liveChange="Onlivechange" />    
+
+                                                    <Label text="Gen Item" design="Bold"/>
+                                                            <ComboBox
+                                                                    id="gentitem"
+                                                                    filterSecondaryValues= "true"
+                                                                    change="onChange"
+                                                                    editable="{baseModel>/common}"
+                                                                    showSecondaryValues= "true"
+                                                                    selectedKey="{baseModel>/ItemCategoryGroupName}"
+                                                                    
+                                                                    items="{
+                                                                    path: 'baseModel>/genItemsModel',length : 10000,
+                                                                sorter: { path: 'ItemCategoryGroupName'}
+                                                                    }">
+                                                            <core:ListItem key="{baseModel>ItemCategoryGroupName}" text="{baseModel>ItemCategoryGroup}" additionalText="{baseModel>ItemCategoryGroupName}"/>
+                                                            </ComboBox>
+                                                            <Text text="{baseModel>/ItemCategoryGroupName}" id="genttext"> </Text>
+          
+                                                    
+                                                    </f:content>
+                                            </f:SimpleForm>
+
+                                            
+                                            
+                                        </VBox>
+
+                                        </uxap:blocks>
+                                    </uxap:ObjectPageSubSection>
+                                </uxap:subSections>
+                            </uxap:ObjectPageSection>
+                       
+                        </uxap:sections>
+                    </uxap:ObjectPageLayout>
+                </content>
+                <footer>
+                    <OverflowToolbar>
+                        <ToolbarSpacer/>
+						 
+                        <Button text="SUBMIT" press="getXCSRFToken" enabled="true" type="Emphasized" class="sapUiTinyMarginEnd"/>
+                    </OverflowToolbar>
+                </footer>
+            </Page>
+            <Page 
+                id="detail3"
+				title="Welcome"
+				backgroundDesign= "Solid" showHeader="true">
+                <content>
+                <VBox 
+                    justifyContent="Center" 
+                    alignItems="Center" 
+                    height="100%">
+                    <HBox justifyContent="Center" alignItems="Center">
+                        <Text text="Please Click on the Add Button" class="largeText"/>
+                        <core:Icon src="sap-icon://add" />
+                        <Text text="to create a new Request." class="largeText"/>
+                    </HBox>
+                </VBox>
+                </content>
+            </Page>
+		</detailPages>
+		<masterPages>
+			<Page
+				id="master"
+				title="Material List"
+				backgroundDesign= "List">
+                <headerContent> 
+                    <Button text="" icon="sap-icon://add" press="OnAddButton" class="sapUiSmallMargin"/>
+                </headerContent>
+                <content>
+                    <SearchField id="searchFieldId" width="100%" liveChange="onSearch" placeholder="Search" />
+                    <List id="listId" mode="SingleSelectMaster" selectionChange="OnIdPress" headerText="" items="{masterData>/}" swipe="handleSwipe" growing="true" growingThreshold="2000" growingScrollToLoad="true">
+                        <items>						
+                            <ObjectListItem
+                                title="Material Creation-{path: 'masterData>attributes/0/value'}" type="Active"
+                                press="onListItemPress">
+                                <firstStatus>
+                                    <ObjectStatus
+                                        text="{masterData>status}"
+                                        state="Success" />
+                                </firstStatus>
+                                <ObjectAttribute text="Date: {path: 'masterData>startedAt', formatter:'.formatter.formatDate'}" />
+                                <ObjectAttribute text="{masterData>rootInstanceId}" />
+                
+                            </ObjectListItem>
+                        </items>
+                    </List>
+                </content>
+			</Page>
+		</masterPages>
+	</SplitApp>
+</mvc:View>

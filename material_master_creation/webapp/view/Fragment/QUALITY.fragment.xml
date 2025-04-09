@@ -1,0 +1,113 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core"
+	xmlns:f="sap.ui.layout.form"
+		xmlns:l="sap.ui.layout" xmlns:fb="sap.ui.comp.filterbar">
+		 <VBox>
+        <f:SimpleForm id="quality"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title=""
+			labelSpanXL="4"
+			labelSpanL="3"
+			labelSpanM="4"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="0"
+			emptySpanL="4"
+			emptySpanM="0"
+			emptySpanS="0"
+			columnsXL="2"
+			columnsL="2"
+			columnsM="2"
+			singleContainerFullSize="false" >
+			<f:content>
+				<core:Title text="" />
+				
+				<Label text="QM In-Proc Active" />
+				<ComboBox
+					editable="{context>/QUALITY}"
+					change="onBooleanValueChange"
+					selectedKey="{context>/quality/QM_IN_PROC_ACTIVE}">
+					<core:ListItem key="true" text="Yes" />
+					<core:ListItem key="false" text="No" />
+
+				</ComboBox>
+
+				<Label text="Inspection Setup"/>
+				<ComboBox
+					id="inspectionComboBox"
+					editable="{context>/QUALITY}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/quality/INSPECTION_SETUP}"
+					items="{
+						path: 'baseModel>/inspectionType',length : 10000,
+						sorter: { path: 'InspectionLotTypeText' }
+					}">
+					<core:ListItem key="{baseModel>InspectionLotTypeText}" text="{baseModel>InspectionLotType}" additionalText="{baseModel>InspectionLotTypeText}"/>
+				</ComboBox>
+				<!-- <Input id="inspectionInput" ></Input> -->
+
+				<Label text="Inspection Type Material Combination Is Active"/>
+				<CheckBox id="inspectionCheckbox" selected="{context>/quality/INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE_B}"></CheckBox>
+				<!-- <Button press="onAddRow" text="Add Row" icon="sap-icon://add" width="30%" type="Emphasized"></Button> -->				
+
+				<core:Title text="" />
+				<Label text="Minimum Remaining Shelf Life" />
+				<Input value="{context>/quality/MINIMUM_REMAINING_SHELF_LIFE}" editable="{context>/QUALITY}" change="onQualityChange"></Input>
+
+				<Label text="Total Shelf Life" />
+				<Input value="{context>/quality/TOTAL_SHELF_LIFE}" editable="{context>/QUALITY}" change="onQualityChange"></Input>
+
+				<Label text="Period Indicator SLED" />
+				<ComboBox
+					editable="{context>/QUALITY}"
+					change="onChangePeriodInd"
+					value="{context>/quality/PERIOD_INDICATOR_SLED_TEXT}"
+					selectedKey="{context>/quality/PERIOD_INDICATOR_SLED}"
+					>
+					<core:ListItem key="D" text="Day" />
+					<core:ListItem key="W" text="Week" />
+					<core:ListItem key="M" text="Month" />
+					<core:ListItem key="Y" text="Year" />
+
+				</ComboBox>
+				<!-- <Input value="{context>/quality/PERIOD_INDICATOR_SLED}" editable="{context>/QUALITY}" change="onQualityChange"></Input> -->
+
+				
+				</f:content>
+		</f:SimpleForm>
+
+	<!-- <Table id="idProductsTable" class="tableClass"
+		inset="false"
+		items="{inspectModel>/inspectData}">
+		<headerToolbar>
+			<OverflowToolbar>
+				<content>
+					<Title text="Inspection Type" level="H2"/>
+					<ToolbarSpacer />
+				</content>
+			</OverflowToolbar>
+		</headerToolbar>
+		<columns>
+			<Column width="auto">
+				<Text text="Inspection Setup" />
+			</Column>
+			<Column minScreenWidth="Tablet" demandPopin="true" width="auto">
+				<Text text="Inspection Type" />
+			</Column>
+		</columns>
+		<items>
+			<ColumnListItem vAlign="Middle">
+				<cells>
+					<Text text="{inspectModel>InspectionSetup}" />
+					<CheckBox selected="{inspectModel>InspectionTypeActive}" enabled="false"/>
+				</cells>
+			</ColumnListItem>
+		</items>
+	</Table> -->
+  
+    </VBox>
+</core:FragmentDefinition>

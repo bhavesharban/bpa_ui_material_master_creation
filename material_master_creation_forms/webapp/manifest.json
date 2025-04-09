@@ -1,0 +1,2984 @@
+{
+    "_version": "1.26.0",
+    "sap.app": {
+        "id": "com.ibs.materialmastercreationforms",
+        "type": "application",
+        "i18n": "i18n/i18n.properties",
+        "applicationVersion": {
+            "version": "0.0.1"
+        },
+        "title": "{{appTitle}}",
+        "description": "{{appDescription}}",
+        "resources": "resources.json",
+        "sourceTemplate": {
+            "id": "@sap/generator-fiori:basic",
+            "version": "1.8.4",
+            "toolsId": "64eaa2a4-288c-4817-86b4-8eb6e525cce8"
+        },
+        "dataSources": {
+            "ZZ1_UNITOFMEASURE_CDS_Annotation": {
+                "uri": "/destinations/A17__/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Annotations(TechnicalName='ZZ1_UNITOFMEASURE_CDS_VAN',Version='0001')/$value/",
+                "type": "ODataAnnotation",
+                "settings": {
+                    "localUri": "localService/ZZ1_UNITOFMEASURE_CDS_Annotation.xml"
+                }
+            },
+            "mainService": {
+                "uri": "/sap/opu/odata/sap/ZZ1_UNITOFMEASURE_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "Z_PURGVALKEY_CDS": {
+                "uri": "/sap/opu/odata/sap/Z_PURGVALKEY_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_SAFETYTIMEINDICATOR_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_SAFETYTIMEINDICATOR_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "Z_VALUATIONCLASS_CDS": {
+                "uri": "/sap/opu/odata/sap/Z_VALUATIONCLASS_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_PURCHASINGGROUP_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_PURCHASINGGROUP_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_STORAGELOCATION_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_STORAGELOCATION_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_TIMEUNIT_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_TIMEUNIT_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_MRPGROUP_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_MRPGROUP_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_ABCINDICATOR_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_ABCINDICATOR_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_MRPTYPE_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_MRPTYPE_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_MRPCONTROLLER_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_MRPCONTROLLER_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_I_MRPLOTSIZINGPROCEDUR_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_I_MRPLOTSIZINGPROCEDUR_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_BACKFLUSH_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_BACKFLUSH_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_PROCUREMENTTYPE_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_PROCUREMENTTYPE_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_STOCKDETERMINATIONGROU_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_STOCKDETERMINATIONGROU_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_SALESORGANIZATION_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_SALESORGANIZATION_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_DISTRIBUTIONCHANNEL_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_DISTRIBUTIONCHANNEL_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_VALUATIONAREA_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_VALUATIONAREA_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_MATERIALSTATISTICSGROU_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_MATERIALSTATISTICSGROU_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_MATERIALPRICINGGROUP_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_MATERIALPRICINGGROUP_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_ACCOUNTASSIGNMENTGROUP_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_ACCOUNTASSIGNMENTGROUP_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_MATERIALCOMMISSIONGROU_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_MATERIALCOMMISSIONGROU_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_ADDMATERIALGROUP1_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_ADDMATERIALGROUP1_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_ADDMATERIALGROUP2_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_ADDMATERIALGROUP2_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_ADDMATERIALGROUP3_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_ADDMATERIALGROUP3_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_ADDMATERIALGROUP4_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_ADDMATERIALGROUP4_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_ADDMATERIALGROUP5_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_ADDMATERIALGROUP5_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_TRANSPORTATIONGROUP_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_TRANSPORTATIONGROUP_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_LOADINGGROUP_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_LOADINGGROUP_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_COUNTRY_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_COUNTRY_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_INSPECTIONTYPE_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_INSPECTIONTYPE_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_CONTROLCODE_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_CONTROLCODE_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_PROFITCENTER_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_PROFITCENTER_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_VALUATIONCATEGORY_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_VALUATIONCATEGORY_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_VALUATIONTYPE_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_VALUATIONTYPE_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            }
+            ,
+            "ZZ1_VALUATIONCLASS_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_VALUATIONCLASS_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_PRICECONTROLINDICATOR_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_PRICECONTROLINDICATOR_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "Z_TAXCATEGORY_CDS": {
+                "uri": "/sap/opu/odata/sap/Z_TAXCATEGORY_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_GENITEMCATGROUP_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_GENITEMCATGROUP_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_VOLUMEUNIT_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_VOLUMEUNIT_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_WEIGHTUNIT_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_WEIGHTUNIT_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "Z_TAXCLASSIFICATION_CDS": {
+                "uri": "/sap/opu/odata/sap/Z_TAXCLASSIFICATION_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_SPECIALPROCUREMENTTYPE_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_SPECIALPROCUREMENTTYPE_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_SCHEDULINGMARGINKEY_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_SCHEDULINGMARGINKEY_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_PLANNINGSTRATEGYGROUP_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_PLANNINGSTRATEGYGROUP_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_CHECKGRPFORAVAILABILIT_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_CHECKGRPFORAVAILABILIT_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_REPETITIVEMANUFACTURIN_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_REPETITIVEMANUFACTURIN_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "ZZ1_COMPANYCOUNTRY_CDS": {
+                "uri": "/sap/opu/odata/sap/ZZ1_COMPANYCOUNTRY_CDS",
+                "type": "OData",
+                "settings": {
+                    "annotations": [ ],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            }
+        }
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": "",
+            "favIcon": "",
+            "phone": "",
+            "phone@2": "",
+            "tablet": "",
+            "tablet@2": ""
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "flexEnabled": true,
+        "dependencies": {
+            "minUI5Version": "1.82.2",
+            "libs": {
+                "sap.m": {},
+                "sap.ui.core": {},
+                "sap.f": {},
+                "sap.suite.ui.generic.template": {},
+                "sap.ui.comp": {},
+                "sap.ui.generic.app": {},
+                "sap.ui.table": {},
+                "sap.ushell": {}
+            }
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "com.ibs.materialmastercreationforms.i18n.i18n"
+                }
+            },
+            "unitMeasure": {
+                "preload": true,
+                "dataSource": "mainService",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "checkGroupAvl": {
+                "preload": true,
+                "dataSource": "ZZ1_CHECKGRPFORAVAILABILIT_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "companyCountry": {
+                "preload": true,
+                "dataSource": "ZZ1_COMPANYCOUNTRY_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "repetativeMProfile": {
+                "preload": true,
+                "dataSource": "ZZ1_REPETITIVEMANUFACTURIN_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "valuationClass": {
+                "preload": true,
+                "dataSource": "Z_VALUATIONCLASS_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "purchaseGroup": {
+                "preload": true,
+                "dataSource": "ZZ1_PURCHASINGGROUP_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "purchasingValueKey": {
+                "preload": true,
+                "dataSource": "Z_PURGVALKEY_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "storageLocation": {
+                "preload": true,
+                "dataSource": "ZZ1_STORAGELOCATION_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "storeTimeUnit": {
+                "preload": true,
+                "dataSource": "ZZ1_TIMEUNIT_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "mrpGroup": {
+                "preload": true,
+                "dataSource": "ZZ1_MRPGROUP_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "abcIndicator": {
+                "preload": true,
+                "dataSource": "ZZ1_ABCINDICATOR_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "mrpType": {
+                "preload": true,
+                "dataSource": "ZZ1_MRPTYPE_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "specialProcurementType": {
+                "preload": true,
+                "dataSource": "ZZ1_SPECIALPROCUREMENTTYPE_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "schedulingMKey": {
+                "preload": true,
+                "dataSource": "ZZ1_SCHEDULINGMARGINKEY_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "safetyTimeInd": {
+                "preload": true,
+                "dataSource": "ZZ1_SAFETYTIMEINDICATOR_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "planningStatGroup": {
+                "preload": true,
+                "dataSource": "ZZ1_PLANNINGSTRATEGYGROUP_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "mrpController": {
+                "preload": true,
+                "dataSource": "ZZ1_MRPCONTROLLER_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "mrpLotSize": {
+                "preload": true,
+                "dataSource": "ZZ1_I_MRPLOTSIZINGPROCEDUR_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "productionProcurementType": {
+                "preload": true,
+                "dataSource": "ZZ1_PROCUREMENTTYPE_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "backflush": {
+                "preload": true,
+                "dataSource": "ZZ1_BACKFLUSH_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "stockDeterminationGroup": {
+                "preload": true,
+                "dataSource": "ZZ1_STOCKDETERMINATIONGROU_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "salesOrganiztion": {
+                "preload": true,
+                "dataSource": "ZZ1_SALESORGANIZATION_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "distributionChannel": {
+                "preload": true,
+                "dataSource": "ZZ1_DISTRIBUTIONCHANNEL_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "plantModel": {
+                "preload": true,
+                "dataSource": "ZZ1_VALUATIONAREA_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "materialstatistics": {
+                "preload": true,
+                "dataSource": "ZZ1_MATERIALSTATISTICSGROU_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "materialPricing": {
+                "preload": true,
+                "dataSource": "ZZ1_MATERIALPRICINGGROUP_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "accountAssignmentGroup": {
+                "preload": true,
+                "dataSource": "ZZ1_ACCOUNTASSIGNMENTGROUP_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "commisionGroup": {
+                "preload": true,
+                "dataSource": "ZZ1_MATERIALCOMMISSIONGROU_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "materialGroup1": {
+                "preload": true,
+                "dataSource": "ZZ1_ADDMATERIALGROUP1_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "materialGroup2": {
+                "preload": true,
+                "dataSource": "ZZ1_ADDMATERIALGROUP2_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "materialGroup3": {
+                "preload": true,
+                "dataSource": "ZZ1_ADDMATERIALGROUP3_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "materialGroup4": {
+                "preload": true,
+                "dataSource": "ZZ1_ADDMATERIALGROUP4_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "materialGroup5": {
+                "preload": true,
+                "dataSource": "ZZ1_ADDMATERIALGROUP5_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "transportationGroup": {
+                "preload": true,
+                "dataSource": "ZZ1_TRANSPORTATIONGROUP_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "loadingGroup": {
+                "preload": true,
+                "dataSource": "ZZ1_LOADINGGROUP_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "countryCDS": {
+                "preload": true,
+                "dataSource": "ZZ1_COUNTRY_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "inspectionType": {
+                "preload": true,
+                "dataSource": "ZZ1_INSPECTIONTYPE_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "controlCode": {
+                "preload": true,
+                "dataSource": "ZZ1_CONTROLCODE_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "profitCenter": {
+                "preload": true,
+                "dataSource": "ZZ1_PROFITCENTER_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "valuationCategory": {
+                "preload": true,
+                "dataSource": "ZZ1_VALUATIONCATEGORY_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "valuationType": {
+                "preload": true,
+                "dataSource": "ZZ1_VALUATIONTYPE_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "priceControl": {
+                "preload": true,
+                "dataSource": "ZZ1_PRICECONTROLINDICATOR_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "taxCategory": {
+                "preload": true,
+                "dataSource": "Z_TAXCATEGORY_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "taxClassificationModel": {
+                "preload": true,
+                "dataSource": "Z_TAXCLASSIFICATION_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "genItemCatModel": {
+                "preload": true,
+                "dataSource": "ZZ1_GENITEMCATGROUP_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "weightUnitModel": {
+                "preload": true,
+                "dataSource": "ZZ1_WEIGHTUNIT_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            },
+            "volumeUnitModel": {
+                "preload": true,
+                "dataSource": "ZZ1_VOLUMEUNIT_CDS",
+                "settings": {
+                    "defaultBindingMode": "TwoWay",
+                    "defaultCountMode": "Inline",
+                    "refreshAfterChange": false,
+                    "metadataUrlParams": {
+                        "sap-value-list": "none"
+                    }
+                }
+            }
+        },
+        "resources": {
+            "css": [
+                {
+                    "uri": "css/style.css"
+                }
+            ]
+        },
+        "routing": {
+            "config": {
+                "routerClass": "sap.m.routing.Router",
+                "viewType": "XML",
+                "async": true,
+                "viewPath": "com.ibs.materialmastercreationforms.view",
+                "controlAggregation": "pages",
+                "controlId": "app",
+                "clearControlAggregation": false
+            },
+            "routes": [
+                {
+                    "name": "RouteMyTaskUI",
+                    "pattern": ":?query:",
+                    "target": [
+                        "TargetMyTaskUI"
+                    ]
+                }
+            ],
+            "targets": {
+                "TargetMyTaskUI": {
+                    "viewType": "XML",
+                    "transition": "slide",
+                    "clearControlAggregation": false,
+                    "viewId": "MyTaskUI",
+                    "viewName": "MyTaskUI"
+                }
+            }
+        },
+        "rootView": {
+            "viewName": "com.ibs.materialmastercreationforms.view.App",
+            "type": "XML",
+            "async": true,
+            "id": "App"
+        }
+    },
+    "sap.cloud": {
+        "public": true,
+        "service": "Material_Master_Creation_App"
+    },
+    "sap.bpa.task": {
+        "_version": "1.0.0",
+        "outcomes": [
+            {
+                "id": "submit",
+                "label": "Submit"
+            }
+        ],
+        "inputs": {
+            "$schema": "http://json-schema.org/draft-07/schema",
+            "title": "input",
+            "type": "object",
+            "required": [],
+            "properties": {
+                "request_no": {
+                    "type": "string",
+                    "title": "request_no"
+                },
+                "initiator": {
+                    "title": "initiator",
+                    "type": "object",
+                    "properties": {
+                        "MATERIAL_TYPE": {
+                            "type": "string",
+                            "title": "MATERIAL_TYPE",
+                            "description": "MATERIAL_TYPE"
+                        },
+                        "PLANT": {
+                            "type": "string",
+                            "title": "PLANT",
+                            "description": "PLANT"
+                        },
+                        "COMPANY": {
+                            "type": "string",
+                            "title": "COMPANY",
+                            "description": "COMPANY"
+                        },
+                        "MATERIAL_GROUP": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP",
+                            "description": "MATERIAL_GROUP"
+                        },
+                        "MATERIAL_DESCRIPTION": {
+                            "type": "string",
+                            "title": "MATERIAL_DESCRIPTION",
+                            "description": "MATERIAL_DESCRIPTION"
+                        },
+                        "BASE_UNIT_OF_MEASURE": {
+                            "type": "string",
+                            "title": "BASE_UNIT_OF_MEASURE",
+                            "description": "BASE_UNIT_OF_MEASURE"
+                        },
+                        "CATEGORY": {
+                            "type": "string",
+                            "title": "CATEGORY",
+                            "description": "CATEGORY"
+                        },
+                        "DIVISION": {
+                            "type": "string",
+                            "title": "DIVISION",
+                            "description": "DIVISION"
+                        },
+                        "MATERIAL_TYPE_NAME": {
+                            "type": "string",
+                            "title": "MATERIAL_TYPE_NAME",
+                            "description": "MATERIAL_TYPE_NAME"
+                        },
+                        
+                        "PLANT_NAME": {
+                            "type": "string",
+                            "title": "PLANT_NAME",
+                            "description": "PLANT_NAME"
+                        },
+                        "COMPANY_NAME": {
+                            "type": "string",
+                            "title": "COMPANY_NAME",
+                            "description": "COMPANY_NAME"
+                        },
+                        "MATERIAL_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_TEXT",
+                            "description": "MATERIAL_GROUP_TEXT"
+                        },
+                        "UOM_LONG_NAME": {
+                            "type": "string",
+                            "title": "UOM_LONG_NAME",
+                            "description": "UOM_LONG_NAME"
+                        },
+                        "DIVISION_NAME": {
+                            "type": "string",
+                            "title": "DIVISION_NAME",
+                            "description": "DIVISION_NAME"
+                        },
+                        "GEN_ITEM_CAT_GROUP": {
+                            "type": "string",
+                            "title": "GEN_ITEM_CAT_GROUP",
+                            "description": "GEN_ITEM_CAT_GROUP"
+                        },
+                        "GEN_ITEM_CAT_GROUP_TEXT":{
+                            "type": "string",
+                            "title": "GEN_ITEM_CAT_GROUP_TEXT",
+                            "description": "GEN_ITEM_CAT_GROUP_TEXT"
+                        },
+                        "CATEGORY_TEXT":{
+                            "type": "string",
+                            "title": "CATEGORY_TEXT",
+                            "description": "CATEGORY_TEXT"
+                        },
+                        "MATERIAL_LONG_DESCRIPTION":{
+                            "type": "string",
+                            "title": "MATERIAL_LONG_DESCRIPTION",
+                            "description": "MATERIAL_LONG_DESCRIPTION"
+                        },
+                        "COUNTRY": {
+                            "type": "string",
+                            "title": "COUNTRY"
+                        },
+                        "COUNTRY_TEXT": {
+                            "type": "string",
+                            "title": "COUNTRY_TEXT"
+                        }
+                    }
+                },
+                "levels": {
+                    "title": "levels",
+                    "type": "object",
+                    "properties": {
+                        "LEVEL_1": {
+                            "type": "string",
+                            "title": "LEVEL_1"
+                        },
+                        "LEVEL_2": {
+                            "type": "string",
+                            "title": "LEVEL_2",
+                            "description": "LEVEL_2"
+                        },
+                        "LEVEL_3": {
+                            "type": "string",
+                            "title": "LEVEL_3",
+                            "description": "LEVEL_3"
+                        },
+                        "LEVEL_4": {
+                            "type": "string",
+                            "title": "LEVEL_4",
+                            "description": "LEVEL_4"
+                        },
+                        "LEVEL_5": {
+                            "type": "string",
+                            "title": "LEVEL_5",
+                            "description": "LEVEL_5"
+                        },
+                        "MAX_LEVEL": {
+                            "type": "string",
+                            "title": "MAX_LEVEL",
+                            "description": "MAX_LEVEL"
+                        },
+                        "LEVEL_NAME": {
+                            "type": "string",
+                            "title": "LEVEL_NAME",
+                            "description": "LEVEL_NAME"
+                        },
+                        "LEVEL_COUNT": {
+                            "type": "string",
+                            "title": "LEVEL_COUNT",
+                            "description": "LEVEL_COUNT"
+                        },
+                        "NA_LEVEL": {
+                            "type": "string",
+                            "title": "NA_LEVEL",
+                            "description": "NA_LEVEL"
+                        }
+                    }
+                },
+                "procurement": {
+                    "title": "procurement",
+                    "type": "object",
+                    "properties": {
+                        "PURCHASING_GROUP": {
+                            "type": "string",
+                            "title": "PURCHASING_GROUP",
+                            "description": "PURCHASING_GROUP"
+                        },
+                        "PO_UNIT_OF_MEASURE": {
+                            "type": "string",
+                            "title": "PO_UNIT_OF_MEASURE",
+                            "description": "PO_UNIT_OF_MEASURE"
+                        },
+                        "PURCHASING_VALUE_KEY": {
+                            "type": "string",
+                            "title": "PURCHASING_VALUE_KEY",
+                            "description": "PURCHASING_VALUE_KEY"
+                        },
+                        "GOOD_RECIEPT_PROCESSING_TIME": {
+                            "type": "string",
+                            "title": "GOOD_RECIEPT_PROCESSING_TIME",
+                            "description": "GOOD_RECIEPT_PROCESSING_TIME"
+                        },
+                        "AUTOMATIC_PO_ALLOWED": {
+                            "type": "boolean",
+                            "title": "AUTOMATIC_PO_ALLOWED"
+                        },
+                        "ALTERNATIVE_UOM_TO_STOCKKEEPING": {
+                            "type": "string",
+                            "title": "ALTERNATIVE_UOM_TO_STOCKKEEPING",
+                            "description": "ALTERNATIVE_UOM_TO_STOCKKEEPING"
+                        },
+                        "DENOMINATOR_CONVERSION_TO_BUOM": {
+                            "type": "string",
+                            "title": "DENOMINATOR_CONVERSION_TO_BUOM",
+                            "description": "DENOMINATOR_CONVERSION_TO_BUOM"
+                        },
+                        "NUMERATOR_CONVERSION_TO_BUOM": {
+                            "type": "string",
+                            "title": "NUMERATOR_CONVERSION_TO_BUOM",
+                            "description": "NUMERATOR_CONVERSION_TO_BUOM"
+                        },
+                        "INTERNATIONAL_ARTICLE_NUMBER": {
+                            "type": "string",
+                            "title": "INTERNATIONAL_ARTICLE_NUMBER",
+                            "description": "INTERNATIONAL_ARTICLE_NUMBER"
+                        },
+                        "CATEGORY_OF_INTERNATION_ARTICLE_NO": {
+                            "type": "string",
+                            "title": "CATEGORY_OF_INTERNATION_ARTICLE_NO",
+                            "description": "CATEGORY_OF_INTERNATION_ARTICLE_NO"
+                        },
+                        "LENGTH_UOM": {
+                            "type": "string",
+                            "title": "LENGTH_UOM",
+                            "description": "LENGTH_UOM"
+                        },
+                        "WIDTH_UOM": {
+                            "type": "string",
+                            "title": "WIDTH_UOM",
+                            "description": "WIDTH_UOM"
+                        },
+                        "HEIGHT_UOM": {
+                            "type": "string",
+                            "title": "HEIGHT_UOM",
+                            "description": "HEIGHT_UOM"
+                        },
+                        "UNIT_OF_DIMENSION_LWM": {
+                            "type": "string",
+                            "title": "UNIT_OF_DIMENSION_LWM",
+                            "description": "UNIT_OF_DIMENSION_LWM"
+                        },
+                        "VOLUME_UOM": {
+                            "type": "string",
+                            "title": "VOLUME_UOM",
+                            "description": "VOLUME_UOM"
+                        },
+                        "VOLUME_UNIT_UOM": {
+                            "type": "string",
+                            "title": "VOLUME_UNIT_UOM",
+                            "description": "VOLUME_UNIT_UOM"
+                        },
+                        "GROSS_WEIGHT_UOM": {
+                            "type": "string",
+                            "title": "GROSS_WEIGHT_UOM",
+                            "description": "GROSS_WEIGHT_UOM"
+                        },
+                        "WEIGHT_UNIT_UOM": {
+                            "type": "string",
+                            "title": "WEIGHT_UNIT_UOM"
+                        },
+                        "PURCHASING_GROUP_TEXT": { 
+                            "type": "string",
+                            "title": "PURCHASING_GROUP_TEXT"
+                        },
+                        "PO_UNIT_OF_MEASURE_TEXT": { 
+                            "type": "string",
+                            "title": "PO_UNIT_OF_MEASURE_TEXT"
+                        },
+                        "PURCHASING_VALUE_KEY_TEXT": {
+                            "type": "string",
+                            "title": "PURCHASING_VALUE_KEY_TEXT"
+                        },
+                        "ALTERNATIVE_UOM_TO_STOCKKEEPING_TEXT": {
+                            "type": "string",
+                            "title": "ALTERNATIVE_UOM_TO_STOCKKEEPING_TEXT"
+                        },
+                        "VOLUME_UNIT_UOM_TEXT": {
+                            "type": "string",
+                            "title": "VOLUME_UNIT_UOM_TEXT"
+                        },
+                        "WEIGHT_UNIT_UOM_TEXT":{
+                            "type": "string",
+                            "title": "WEIGHT_UNIT_UOM_TEXT"
+                        }
+                    }
+                },
+                "production_plant": {
+                    "title": "production_plant",
+                    "type": "object",
+                    "properties": {
+                        "MRP_GROUP": {
+                            "type": "string",
+                            "title": "MRP_GROUP"
+                        },
+                        "ABC_INDICATOR": {
+                            "type": "string",
+                            "title": "ABC_INDICATOR"
+                        },
+                        "MRP_TYPE": {
+                            "type": "string",
+                            "title": "MRP_TYPE"
+                        },
+                        "MRP_CONTROLLER": {
+                            "type": "string",
+                            "title": "MRP_CONTROLLER"
+                        },
+                        "REORDER_POINT": {
+                            "type": "string",
+                            "title": "REORDER_POINT"
+                        },
+                        "LOT_SIZING_PROC": {
+                            "type": "string",
+                            "title": "LOT_SIZING_PROC"
+                        },
+                        "MINIMUM_LOT_SIZE": {
+                            "type": "string",
+                            "title": "MINIMUM_LOT_SIZE"
+                        },
+                        "MAXIMUM_LOT_SIZE": {
+                            "type": "string",
+                            "title": "MAXIMUM_LOT_SIZE"
+                        },
+                        "FIXED_LOT_SIZE": {
+                            "type": "string",
+                            "title": "FIXED_LOT_SIZE"
+                        },
+                        "MAX_STOCK_LEVEL": {
+                            "type": "string",
+                            "title": "MAX_STOCK_LEVEL"
+                        },
+                        "ASSEMBLY_SCRAP_PERCENTAGE": {
+                            "type": "string",
+                            "title": "ASSEMBLY_SCRAP_PERCENTAGE"
+                        },
+                        "ROUNDING_PROFILE": {
+                            "type": "string",
+                            "title": "ROUNDING_PROFILE"
+                        },
+                        "PROCUREMENT_TYPE": {
+                            "type": "string",
+                            "title": "PROCUREMENT_TYPE"
+                        },
+                        "SPECIAL_PROCUREMENT_TYPE": {
+                            "type": "string",
+                            "title": "SPECIAL_PROCUREMENT_TYPE"
+                        },
+                        "INDICATOR_BACKFLUSH": {
+                            "type": "string",
+                            "title": "INDICATOR_BACKFLUSH"
+                        },
+                        "STORAGE_LOCATION_FOR_EXTERNAL_PROC": {
+                            "type": "string",
+                            "title": "STORAGE_LOCATION_FOR_EXTERNAL_PROC"
+                        },
+                        "PROD_STORAGE_LOCATION": { 
+                            "type": "string",
+                            "title": "PROD_STORAGE_LOCATION"
+                        },
+                        "STOCK_DETERMINATION_GROUP": { 
+                            "type": "string",
+                            "title": "STOCK_DETERMINATION_GROUP"
+                        },
+                        "SCHEDULING_MARGIN_KEY": { 
+                            "type": "string",
+                            "title": "SCHEDULING_MARGIN_KEY"
+                        },
+                        "SAFETY_STOCK": {
+                            "type": "string",
+                            "title": "SAFETY_STOCK",
+                            "description": "SAFETY_STOCK"
+                        },
+                        "MINIMUM_SAFETY_STOCK": {
+                            "type": "string",
+                            "title": "MINIMUM_SAFETY_STOCK",
+                            "description": "MINIMUM_SAFETY_STOCK"
+                        },
+                        "SAFETY_TIME_INDICATOR": { 
+                            "type": "string",
+                            "title": "SAFETY_TIME_INDICATOR"
+                        },
+                        "PLANNING_STRATEGY_GROUP": { 
+                            "type": "string",
+                            "title": "PLANNING_STRATEGY_GROUP"
+                        },
+                        "CHECK_GROUP_FOR_AVAILABILTIY": { 
+                            "type": "string",
+                            "title": "CHECK_GROUP_FOR_AVAILABILTIY"
+                        },
+                        "DEPENDENT_REQUIREMENT_FOR_INDIVIDUAL": { 
+                            "type": "string",
+                            "title": "DEPENDENT_REQUIREMENT_FOR_INDIVIDUAL"
+                        },
+
+                        "REPETATIVE_MANUFACTURING_ALLOWED": { 
+                            "type": "boolean",
+                            "title": "REPETATIVE_MANUFACTURING_ALLOWED"
+                        },
+
+                        "REPETATIVE_MANUFACTURING_PROFILE": { 
+                            "type": "string",
+                            "title": "REPETATIVE_MANUFACTURING_PROFILE"
+                        },
+                        "MRP_GROUP_TEXT": { 
+                            "type": "string",
+                            "title": "MRP_GROUP_TEXT"
+                        },
+                        "ABC_INDICATOR_TEXT": { 
+                            "type": "string",
+                            "title": "ABC_INDICATOR_TEXT"
+                        },
+                        "MRP_TYPE_TEXT": { 
+                            "type": "string",
+                            "title": "MRP_TYPE_TEXT"
+                        },
+                        "MRP_CONTROLLER_TEXT": { 
+                            "type": "string",
+                            "title": "MRP_CONTROLLER_TEXT"
+                        },
+                        "LOT_SIZING_PROCEDURE_TEXT": { 
+                            "type": "string",
+                            "title": "LOT_SIZING_PROCEDURE_TEXT"
+                        },
+                        "PROCUREMENT_TYPE_TEXT": { 
+                            "type": "string",
+                            "title": "PROCUREMENT_TYPE_TEXT"
+                        },
+                        "SPECIAL_PROCUREMENT_TYPE_TEXT": { 
+                            "type": "string",
+                            "title": "SPECIAL_PROCUREMENT_TYPE_TEXT"
+                        },
+                        "INDICATOR_BACKFLUSH_TEXT": { 
+                            "type": "string",
+                            "title": "INDICATOR_BACKFLUSH_TEXT"
+                        },
+                        "STORAGE_LOCATION_FOR_EXTERNAL_PROC_TEXT": { 
+                            "type": "string",
+                            "title": "STORAGE_LOCATION_FOR_EXTERNAL_PROC_TEXT"
+                        },
+                        "PROD_STORAGE_LOCATION_TEXT": { 
+                            "type": "string",
+                            "title": "PROD_STORAGE_LOCATION_TEXT"
+                        },
+
+                        "STOCK_DETERMINATION_GROUP_TEXT": { 
+                            "type": "string",
+                            "title": "STOCK_DETERMINATION_GROUP_TEXT"
+                        },
+                        "SCHEDULING_MARGIN_KEY_TEXT": { 
+                            "type": "string",
+                            "title": "SCHEDULING_MARGIN_KEY_TEXT"
+                        },
+                        "SAFETY_TIME_INDICATOR_TEXT": { 
+                            "type": "string",
+                            "title": "SAFETY_TIME_INDICATOR_TEXT"
+                        },
+                        "PLANNING_STRATEGY_GROUP_TEXT": { 
+                            "type": "string",
+                            "title": "PLANNING_STRATEGY_GROUP_TEXT"
+                        },
+                        "CHECK_GROUP_FOR_AVAILABILITY_TEXT": { 
+                            "type": "string",
+                            "title": "CHECK_GROUP_FOR_AVAILABILITY_TEXT"
+                        },
+                        "DEPENDENT_REQUIREMENT_INDIVIDUAL_TEXT": { 
+                            "type": "string",
+                            "title": "DEPENDENT_REQUIREMENT_INDIVIDUAL_TEXT"
+                        },
+                        "REPETATIVE_MANUFACTURING_ALLOWED_TEXT": { 
+                            "type": "string",
+                            "title": "REPETATIVE_MANUFACTURING_ALLOWED_TEXT"
+                        },
+                        "REPETATIVE_MANUFACTURING_PROFILE_TEXT": { 
+                            "type": "string",
+                            "title": "REPETATIVE_MANUFACTURING_PROFILE_TEXT"
+                        }
+
+                        
+                        
+                      
+                       
+                        
+                       
+                        
+                        
+                       
+                    }
+                },
+                "store": {
+                    "title": "store",
+                    "type": "object",
+                    "properties": {
+                        "STORAGE_LOCATION": {
+                            "type": "string",
+                            "title": "STORAGE_LOCATION"
+                        },
+                        "STORAGE_BIN": {
+                            "type": "string",
+                            "title": "STORAGE_BIN"
+                        },
+                        "MAXIMUM_STORAGE_PERIOD": {
+                            "type": "string",
+                            "title": "MAXIMUM_STORAGE_PERIOD"
+                        },
+                        "TIME_UNIT": {
+                            "type": "string",
+                            "title": "TIME_UNIT"
+                        },
+                        "BATCH_MGMT_REQUIRE_INDICATOR": {
+                            "type": "boolean",
+                            "title": "BATCH_MGMT_REQUIRE_INDICATOR"
+                        },
+                        "STORAGE_LOCATION_TEXT": { 
+                            "type": "string",
+                            "title": "STORAGE_LOCATION_TEXT"
+                        },
+                        "STORAGE_BIN_TEXT": { 
+                            "type": "string",
+                            "title": "STORAGE_BIN_TEXT"
+                        },
+                        "TIME_UNIT_TEXT": { 
+                            "type": "string",
+                            "title": "TIME_UNIT_TEXT"
+                        },
+                        "BATCH_MGMT_REQUIRE_INDICATOR_TEXT": { 
+                            "type": "string",
+                            "title": "BATCH_MGMT_REQUIRE_INDICATOR_TEXT"
+                        }
+                    }
+                },
+                "quality": {
+                    "title": "quality",
+                    "type": "object",
+                    "properties": {
+                        "CATLOG_PROFILE": {
+                            "type": "string",
+                            "title": "CATLOG_PROFILE"
+                        },
+                        "QM_IN_PROC_ACTIVE": {
+                            "type": "boolean",
+                            "title": "QM_IN_PROC_ACTIVE"
+                        },
+                        "HANDLING_UNIT_TYPE": {
+                            "type": "string",
+                            "title": "HANDLING_UNIT_TYPE"
+                        },
+                        "INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE": {
+                            "type": "string",
+                            "title": "INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE"
+                        },
+                        "INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE_B": {
+                            "type": "boolean",
+                            "title": "INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE_B"
+                        },
+                        "MINIMUM_REMAINING_SHELF_LIFE": {
+                            "type": "string",
+                            "title": "MINIMUM_REMAINING_SHELF_LIFE"
+                        },
+                        "TOTAL_SHELF_LIFE": {
+                            "type": "string",
+                            "title": "TOTAL_SHELF_LIFE"
+                        },
+                        "PERIOD_INDICATOR_SLED": {
+                            "type": "string",
+                            "title": "PERIOD_INDICATOR_SLED"
+                        },
+                        "PERIOD_INDICATOR_SLED_TEXT": {
+                            "type": "string",
+                            "title": "PERIOD_INDICATOR_SLED"
+                        },
+                        "MINIMUM_REMAINING_SHELF_LIFE_TEXT": {
+                            "type": "string",
+                            "title": "MINIMUM_REMAINING_SHELF_LIFE_TEXT"
+                        },
+                        "TOTAL_SHELF_LIFE_TEXT":{
+                            "type": "string",
+                            "title": "TOTAL_SHELF_LIFE_TEXT"
+                        },
+                        "INSPECTION_SETUP":{
+                            "type": "string",
+                            "title": "INSPECTION_SETUP"
+                        }
+                        
+                    }
+                },
+                "finance": {
+                    "title": "finance",
+                    "type": "object",
+                    "properties": {
+                        "CONTROL_CODE": {
+                            "type": "string",
+                            "title": "CONTROL_CODE"
+                        },
+                        "PROFIT_CENTER": {
+                            "type": "string",
+                            "title": "PROFIT_CENTER"
+                        },
+                        "VALUATION_TYPE": {
+                            "type": "string",
+                            "title": "VALUATION_TYPE"
+                        },
+                        "VALUATION_CATEGORY": {
+                            "type": "string",
+                            "title": "VALUATION_CATEGORY"
+                        },
+                        "VALUATION_CLASS": {
+                            "type": "string",
+                            "title": "VALUATION_CLASS"
+                        },
+                        "PRICE_CONTROL_INDICATOR": {
+                            "type": "string",
+                            "title": "PRICE_CONTROL_INDICATOR"
+                        },
+                        "MOVING_AVG_PRICE_PER_PERIODIC_UNIT_PRICE": {
+                            "type": "string",
+                            "title": "MOVING_AVG_PRICE_PER_PERIODIC_UNIT_PRICE"
+                        },
+                        "PRICE_UNIT": {
+                            "type": "string",
+                            "title": "PRICE_UNIT"
+                        },
+                        "FUTURE_PRICE": {
+                            "type": "string",
+                            "title": "FUTURE_PRICE"
+                        },
+                        "ORIGIN_OF_MATERIAL": {
+                            "type": "string",
+                            "title": "ORIGIN_OF_MATERIAL"
+                        },
+                        "MATERIAL_COST_WITH_QUANTITY_STRUCTURE": {
+                            "type": "string",
+                            "title": "MATERIAL_COST_WITH_QUANTITY_STRUCTURE"
+                        },
+                        "MATERIAL_RELATED_ORIGIN": {
+                            "type": "string",
+                            "title": "MATERIAL_RELATED_ORIGIN"
+                        },
+                        "FUTURE_PLANNED_PRICE_1": {
+                            "type": "string",
+                            "title": "FUTURE_PLANNED_PRICE_1"
+                        },
+                        "DATE_FROM_FUTURE_PLAN1_VALID": {
+                            "type": "string",
+                            "title": "DATE_FROM_FUTURE_PLAN1_VALID"
+                        },
+                        "FUTURE_PLANNED_PRICE_2": {
+                            "type": "string",
+                            "title": "FUTURE_PLANNED_PRICE_2"
+                        },
+                        "DATE_FROM_FUTURE_PLAN2_VALID": {
+                            "type": "string",
+                            "title": "DATE_FROM_FUTURE_PLAN2_VALID"
+                        },
+                        "DEPARTURE_COUNTRY_GOODS_SENT": {
+                            "type": "string",
+                            "title": "DEPARTURE_COUNTRY_GOODS_SENT"
+                        },
+                        "DEPARTURE_COUNTRY_GOODS_SENT_TEXT": {
+                            "type": "string",
+                            "title": "DEPARTURE_COUNTRY_GOODS_SENT_TEXT"
+                        },
+                        "CONTROL_CODE_TEXT": {
+                            "type": "string",
+                            "title": "CONTROL_CODE_TEXT"
+                        },                        
+                        "PROFIT_CENTER_TEXT": {
+                            "type": "string",
+                            "title": "PROFIT_CENTER_TEXT"
+                        },
+                        "VALUATION_TYPE_TEXT": {
+                            "type": "string",
+                            "title": "VALUATION_TYPE_TEXT"
+                        },
+                        "VALUATION_CATEGORY_TEXT": {
+                            "type": "string",
+                            "title": "VALUATION_CATEGORY_TEXT"
+                        },
+                        "VALUATION_CLASS_TEXT": {
+                            "type": "string",
+                            "title": "VALUATION_CLASS_TEXT"
+                        },
+                        "PRICE_CONTROL_INDICATOR_TEXT": {
+                            "type": "string",
+                            "title": "PRICE_CONTROL_INDICATOR_TEXT"
+                        },
+                        "to_SalesText": {
+                            "type": "object",
+                            "title": "to_SalesText",
+                            "properties": {
+                                "results": {
+                                    "type" : "array",
+                                    "title":"results",
+                                    "items":{
+                                        "type": "object",
+                                        "title":"items",
+                                        "properties": {
+                            
+                                        "Product": {
+                                            "type": "string",
+                                            "title": "Product"
+                                        },
+                                        "Country_Text": {
+                                            "type": "string",
+                                            "title": "Country_Text"
+                                        },
+                                        "TaxCategory_Text": {
+                                            "type": "string",
+                                            "title": "TaxCategory_Text"
+                                        },
+                                        "TaxClassification_Text": {
+                                            "type": "string",
+                                            "title": "TaxClassification_Text"
+                                        }
+                                    }
+                                    }
+                                }
+                            }
+                        },
+                        "to_SalesTax": {
+                            "type": "object",
+                            "title": "to_SalesTax",
+                            "properties": {
+                                "results": {
+                                    "type" : "array",
+                                    "title":"results",
+                                    "items":{
+                                        "type": "object",
+                                        "title":"items",
+                                        "properties": {
+                                        
+                                        "TaxCategory": {
+                                            "type": "string",
+                                            "title": "TaxCategory"
+                                        },
+                                        "TaxClassification": {
+                                            "type": "string",
+                                            "title": "TaxClassification"
+                                        },
+                                        "Product": {
+                                            "type": "string",
+                                            "title": "Product"
+                                        },
+                                        "Country": {
+                                            "type": "string",
+                                            "title": "Country"
+                                        }
+                                    }
+                                    }
+                                }
+                            }
+                        },
+                        "COUNTRY": {
+                            "type": "string",
+                            "title": "COUNTRY"
+                        },
+                        "COUNTRY_TEXT": {
+                            "type": "string",
+                            "title": "COUNTRY_TEXT"
+                        }
+                    }   
+                },
+                "sales_marketing": {
+                    "title": "sales_marketing",
+                    "type": "object",
+                    "properties": {
+                        "SALES_ORGANIZATION": {
+                            "type": "string",
+                            "title": "SALES_ORGANIZATION"
+                        },
+                        "DISTRIBUTION_CHANNEL": {
+                            "type": "string",
+                            "title": "DISTRIBUTION_CHANNEL"
+                        },
+                        "SALES_UNIT": {
+                            "type": "string",
+                            "title": "SALES_UNIT"
+                        },
+                        "DELIVERING_PLANT": {
+                            "type": "string",
+                            "title": "DELIVERING_PLANT"
+                        },
+                        "CASH_DISCOUNT_INDICATOR": {
+                            "type": "boolean",
+                            "title": "CASH_DISCOUNT_INDICATOR"
+                        },
+                        "MIN_ORDER_QUANTITY_BUOM": {
+                            "type": "string",
+                            "title": "MIN_ORDER_QUANTITY_BUOM"
+                        },
+                        "MIN_DELIVERY_QUANTITY": {
+                            "type": "string",
+                            "title": "MIN_DELIVERY_QUANTITY"
+                        },
+                        "DELIVERY_UNIT": {
+                            "type": "string",
+                            "title": "DELIVERY_UNIT"
+                        },
+                        "UOM_DELIVERY_UNIT": {
+                            "type": "string",
+                            "title": "UOM_DELIVERY_UNIT"
+                        },
+                        "ROUNDING_PROFILE": {
+                            "type": "string",
+                            "title": "ROUNDING_PROFILE"
+                        },
+                        "MATERIAL_STATISTIC_GROUP": {
+                            "type": "string",
+                            "title": "MATERIAL_STATISTIC_GROUP"
+                        },
+                        "ITEM_CATEGORY_GROUP": {
+                            "type": "string",
+                            "title": "ITEM_CATEGORY_GROUP"
+                        },
+                        "PRICING_REFERENCE_MATERIAL": {
+                            "type": "string",
+                            "title": "PRICING_REFERENCE_MATERIAL"
+                        },
+                        "MATERIAL_PRICE_GROUP": {
+                            "type": "string",
+                            "title": "MATERIAL_PRICE_GROUP"
+                        },
+                        "ACCOUNT_ASSIGNMENT_GROUP": {
+                            "type": "string",
+                            "title": "ACCOUNT_ASSIGNMENT_GROUP"
+                        },
+                        "COMISSION_GROUP": {
+                            "type": "string",
+                            "title": "COMISSION_GROUP"
+                        },
+                        "MATERIAL_GROUP_1": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_1"
+                        },
+                        "MATERIAL_GROUP_2": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_2"
+                        },
+                        "MATERIAL_GROUP_3": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_3"
+                        },
+                        "MATERIAL_GROUP_4": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_4"
+                        },
+                        "MATERIAL_GROUP_5": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_5"
+                        },
+                        "TRANSPORTATION_GROUP": {
+                            "type": "string",
+                            "title": "TRANSPORTATION_GROUP"
+                        },
+                        "LOADING_GROUP": {
+                            "type": "string",
+                            "title": "LOADING_GROUP"
+                        },
+                        "SALES_ORGANIZATION_TEXT": {
+                            "type": "string",
+                            "title": "SALES_ORGANIZATION_TEXT"
+                        },
+                        "DISTRIBUTION_CHANNEL_TEXT": {
+                            "type": "string",
+                            "title": "DISTRIBUTION_CHANNEL_TEXT"
+                        },
+                        "SALES_UNIT_TEXT": {
+                            "type": "string",
+                            "title": "SALES_UNIT_TEXT"
+                        },
+                        "DELIVERING_PLANT_TEXT": {
+                            "type": "string",
+                            "title": "DELIVERING_PLANT_TEXT"
+                        },
+                        "UOM_DELIVERY_UNIT_TEXT": {
+                            "type": "string",
+                            "title": "UOM_DELIVERY_UNIT_TEXT"
+                        },
+                        "ROUNDING_PROFILE_TEXT": {
+                            "type": "string",
+                            "title": "ROUNDING_PROFILE_TEXT"
+                        },
+                        "MATERIAL_STATISTIC_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_STATISTIC_GROUP_TEXT"
+                        },
+                        "ITEM_CATEGORY_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "ITEM_CATEGORY_GROUP_TEXT"
+                        },
+                        "PRICING_REFERENCE_MATERIAL_TEXT": {
+                            "type": "string",
+                            "title": "PRICING_REFERENCE_MATERIAL_TEXT"
+                        },
+                        "MATERIAL_PRICE_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_PRICE_GROUP_TEXT"
+                        },
+                        "ACCOUNT_ASSIGNMENT_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "ACCOUNT_ASSIGNMENT_GROUP_TEXT"
+                        },
+                        "COMISSION_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "COMISSION_GROUP_TEXT"
+                        },
+                        "MATERIAL_GROUP_1_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_1_TEXT"
+                        },
+                        "MATERIAL_GROUP_2_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_2_TEXT"
+                        },
+                        "MATERIAL_GROUP_3_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_3_TEXT"
+                        },
+                        "MATERIAL_GROUP_4_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_4_TEXT"
+                        },
+                        "MATERIAL_GROUP_5_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_5_TEXT"
+                        },
+                        "TRANSPORTATION_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "TRANSPORTATION_GROUP_TEXT"
+                        },
+                        "LOADING_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "LOADING_GROUP_TEXT"
+                        }
+                    }
+                }
+            }
+        },
+        "outputs": {
+            "$schema": "http://json-schema.org/draft-07/schema",
+            "title": "output",
+            "type": "object",
+            "required": [],
+            "properties": {
+                "request_no": {
+                    "type": "string",
+                    "title": "request_no"
+                },
+                "initiator": {
+                    "title": "initiator",
+                    "type": "object",
+                    "properties": {
+                        "MATERIAL_TYPE": {
+                            "type": "string",
+                            "title": "MATERIAL_TYPE",
+                            "description": "MATERIAL_TYPE"
+                        },
+                        "PLANT": {
+                            "type": "string",
+                            "title": "PLANT",
+                            "description": "PLANT"
+                        },
+                        "COMPANY": {
+                            "type": "string",
+                            "title": "COMPANY",
+                            "description": "COMPANY"
+                        },
+                        "MATERIAL_GROUP": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP",
+                            "description": "MATERIAL_GROUP"
+                        },
+                        "MATERIAL_DESCRIPTION": {
+                            "type": "string",
+                            "title": "MATERIAL_DESCRIPTION",
+                            "description": "MATERIAL_DESCRIPTION"
+                        },
+                        "BASE_UNIT_OF_MEASURE": {
+                            "type": "string",
+                            "title": "BASE_UNIT_OF_MEASURE",
+                            "description": "BASE_UNIT_OF_MEASURE"
+                        },
+                        "CATEGORY": {
+                            "type": "string",
+                            "title": "CATEGORY",
+                            "description": "CATEGORY"
+                        },
+                        "DIVISION": {
+                            "type": "string",
+                            "title": "DIVISION",
+                            "description": "DIVISION"
+                        },
+                        "GEN_ITEM_CAT_GROUP": {
+                            "type": "string",
+                            "title": "GEN_ITEM_CAT_GROUP",
+                            "description": "GEN_ITEM_CAT_GROUP"
+                        },
+                        "MATERIAL_TYPE_NAME": {
+                            "type": "string",
+                            "title": "MATERIAL_TYPE_NAME",
+                            "description": "MATERIAL_TYPE_NAME"
+                        },
+                        "PLANT_NAME": {
+                            "type": "string",
+                            "title": "PLANT_NAME",
+                            "description": "PLANT_NAME"
+                        },
+                        "COMPANY_NAME": {
+                            "type": "string",
+                            "title": "COMPANY_NAME",
+                            "description": "COMPANY_NAME"
+                        },
+                        "MATERIAL_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_TEXT",
+                            "description": "MATERIAL_GROUP_TEXT"
+                        },
+                        "UOM_LONG_NAME": {
+                            "type": "string",
+                            "title": "UOM_LONG_NAME",
+                            "description": "UOM_LONG_NAME"
+                        },
+                        "DIVISION_NAME": {
+                            "type": "string",
+                            "title": "DIVISION_NAME",
+                            "description": "DIVISION_NAME"
+                        },
+                        "GEN_ITEM_CAT_GROUP_TEXT":{
+                            "type": "string",
+                            "title": "GEN_ITEM_CAT_GROUP_TEXT",
+                            "description": "GEN_ITEM_CAT_GROUP_TEXT"
+                        },
+                        "CATEGORY_TEXT":{
+                            "type": "string",
+                            "title": "CATEGORY_TEXT",
+                            "description": "CATEGORY_TEXT"
+                        },
+                        "MATERIAL_LONG_DESCRIPTION":{
+                            "type": "string",
+                            "title": "MATERIAL_LONG_DESCRIPTION",
+                            "description": "MATERIAL_LONG_DESCRIPTION"
+                        },
+                        "COUNTRY": {
+                            "type": "string",
+                            "title": "COUNTRY"
+                        },
+                        "COUNTRY_TEXT": {
+                            "type": "string",
+                            "title": "COUNTRY_TEXT"
+                        }
+                    }
+                },
+                "levels": {
+                    "title": "levels",
+                    "type": "object",
+                    "properties": {
+                        "LEVEL_1": {
+                            "type": "string",
+                            "title": "LEVEL_1"
+                        },
+                        "LEVEL_2": {
+                            "type": "string",
+                            "title": "LEVEL_2",
+                            "description": "LEVEL_2"
+                        },
+                        "LEVEL_3": {
+                            "type": "string",
+                            "title": "LEVEL_3",
+                            "description": "LEVEL_3"
+                        },
+                        "LEVEL_4": {
+                            "type": "string",
+                            "title": "LEVEL_4",
+                            "description": "LEVEL_4"
+                        },
+                        "LEVEL_5": {
+                            "type": "string",
+                            "title": "LEVEL_5",
+                            "description": "LEVEL_5"
+                        },
+                        "MAX_LEVEL": {
+                            "type": "string",
+                            "title": "MAX_LEVEL",
+                            "description": "MAX_LEVEL"
+                        },
+                        "LEVEL_NAME": {
+                            "type": "string",
+                            "title": "LEVEL_NAME",
+                            "description": "LEVEL_NAME"
+                        },
+                        "LEVEL_COUNT": {
+                            "type": "string",
+                            "title": "LEVEL_COUNT",
+                            "description": "LEVEL_COUNT"
+                        },
+                        "NA_LEVEL": {
+                            "type": "string",
+                            "title": "NA_LEVEL",
+                            "description": "NA_LEVEL"
+                        }
+                    }
+                },
+                "procurement": {
+                    "title": "procurement",
+                    "type": "object",
+                    "properties": {
+                        "PURCHASING_GROUP": {
+                            "type": "string",
+                            "title": "PURCHASING_GROUP",
+                            "description": "PURCHASING_GROUP"
+                        },
+                        "PO_UNIT_OF_MEASURE": {
+                            "type": "string",
+                            "title": "PO_UNIT_OF_MEASURE",
+                            "description": "PO_UNIT_OF_MEASURE"
+                        },
+                        "PURCHASING_VALUE_KEY": {
+                            "type": "string",
+                            "title": "PURCHASING_VALUE_KEY",
+                            "description": "PURCHASING_VALUE_KEY"
+                        },
+                        "GOOD_RECIEPT_PROCESSING_TIME": {
+                            "type": "string",
+                            "title": "GOOD_RECIEPT_PROCESSING_TIME",
+                            "description": "GOOD_RECIEPT_PROCESSING_TIME"
+                        },
+                        "AUTOMATIC_PO_ALLOWED": {
+                            "type": "boolean",
+                            "title": "AUTOMATIC_PO_ALLOWED"
+                        },
+                        "ALTERNATIVE_UOM_TO_STOCKKEEPING": {
+                            "type": "string",
+                            "title": "ALTERNATIVE_UOM_TO_STOCKKEEPING",
+                            "description": "ALTERNATIVE_UOM_TO_STOCKKEEPING"
+                        },
+                        "DENOMINATOR_CONVERSION_TO_BUOM": {
+                            "type": "string",
+                            "title": "DENOMINATOR_CONVERSION_TO_BUOM",
+                            "description": "DENOMINATOR_CONVERSION_TO_BUOM"
+                        },
+                        "NUMERATOR_CONVERSION_TO_BUOM": {
+                            "type": "string",
+                            "title": "NUMERATOR_CONVERSION_TO_BUOM",
+                            "description": "NUMERATOR_CONVERSION_TO_BUOM"
+                        },
+                        "INTERNATIONAL_ARTICLE_NUMBER": {
+                            "type": "string",
+                            "title": "INTERNATIONAL_ARTICLE_NUMBER",
+                            "description": "INTERNATIONAL_ARTICLE_NUMBER"
+                        },
+                        "CATEGORY_OF_INTERNATION_ARTICLE_NO": {
+                            "type": "string",
+                            "title": "CATEGORY_OF_INTERNATION_ARTICLE_NO",
+                            "description": "CATEGORY_OF_INTERNATION_ARTICLE_NO"
+                        },
+                        "LENGTH_UOM": {
+                            "type": "string",
+                            "title": "LENGTH_UOM",
+                            "description": "LENGTH_UOM"
+                        },
+                        "WIDTH_UOM": {
+                            "type": "string",
+                            "title": "WIDTH_UOM",
+                            "description": "WIDTH_UOM"
+                        },
+                        "HEIGHT_UOM": {
+                            "type": "string",
+                            "title": "HEIGHT_UOM",
+                            "description": "HEIGHT_UOM"
+                        },
+                        "UNIT_OF_DIMENSION_LWM": {
+                            "type": "string",
+                            "title": "UNIT_OF_DIMENSION_LWM",
+                            "description": "UNIT_OF_DIMENSION_LWM"
+                        },
+                        "VOLUME_UOM": {
+                            "type": "string",
+                            "title": "VOLUME_UOM",
+                            "description": "VOLUME_UOM"
+                        },
+                        "VOLUME_UNIT_UOM": {
+                            "type": "string",
+                            "title": "VOLUME_UNIT_UOM",
+                            "description": "VOLUME_UNIT_UOM"
+                        },
+                        "GROSS_WEIGHT_UOM": {
+                            "type": "string",
+                            "title": "GROSS_WEIGHT_UOM",
+                            "description": "GROSS_WEIGHT_UOM"
+                        },
+                        "WEIGHT_UNIT_UOM": {
+                            "type": "string",
+                            "title": "WEIGHT_UNIT_UOM"
+                        },
+                        "PURCHASING_GROUP_TEXT": { 
+                            "type": "string",
+                            "title": "PURCHASING_GROUP_TEXT"
+                        },
+                        "PO_UNIT_OF_MEASURE_TEXT": { 
+                            "type": "string",
+                            "title": "PO_UNIT_OF_MEASURE_TEXT"
+                        },
+                        "PURCHASING_VALUE_KEY_TEXT": {
+                            "type": "string",
+                            "title": "PURCHASING_VALUE_KEY_TEXT"
+                        },
+                        "ALTERNATIVE_UOM_TO_STOCKKEEPING_TEXT": {
+                            "type": "string",
+                            "title": "ALTERNATIVE_UOM_TO_STOCKKEEPING_TEXT"
+                        },
+                        "VOLUME_UNIT_UOM_TEXT": {
+                            "type": "string",
+                            "title": "VOLUME_UNIT_UOM_TEXT"
+                        },
+                        "WEIGHT_UNIT_UOM_TEXT":{
+                            "type": "string",
+                            "title": "WEIGHT_UNIT_UOM_TEXT"
+                        }
+                    }
+                },
+                "production_plant": {
+                    "title": "production_plant",
+                    "type": "object",
+                    "properties": {
+                        "MRP_GROUP": {
+                            "type": "string",
+                            "title": "MRP_GROUP"
+                        },
+                        "ABC_INDICATOR": {
+                            "type": "string",
+                            "title": "ABC_INDICATOR"
+                        },
+                        "MRP_TYPE": {
+                            "type": "string",
+                            "title": "MRP_TYPE"
+                        },
+                        "MRP_CONTROLLER": {
+                            "type": "string",
+                            "title": "MRP_CONTROLLER"
+                        },
+                        "REORDER_POINT": {
+                            "type": "string",
+                            "title": "REORDER_POINT"
+                        },
+                        "LOT_SIZING_PROC": {
+                            "type": "string",
+                            "title": "LOT_SIZING_PROC"
+                        },
+                        "MINIMUM_LOT_SIZE": {
+                            "type": "string",
+                            "title": "MINIMUM_LOT_SIZE"
+                        },
+                        "MAXIMUM_LOT_SIZE": {
+                            "type": "string",
+                            "title": "MAXIMUM_LOT_SIZE"
+                        },
+                        "FIXED_LOT_SIZE": {
+                            "type": "string",
+                            "title": "FIXED_LOT_SIZE"
+                        },
+                        "MAX_STOCK_LEVEL": {
+                            "type": "string",
+                            "title": "MAX_STOCK_LEVEL"
+                        },
+                        "ASSEMBLY_SCRAP_PERCENTAGE": {
+                            "type": "string",
+                            "title": "ASSEMBLY_SCRAP_PERCENTAGE"
+                        },
+                        "ROUNDING_PROFILE": {
+                            "type": "string",
+                            "title": "ROUNDING_PROFILE"
+                        },
+                        "PROCUREMENT_TYPE": {
+                            "type": "string",
+                            "title": "PROCUREMENT_TYPE"
+                        },
+                        "SPECIAL_PROCUREMENT_TYPE": {
+                            "type": "string",
+                            "title": "SPECIAL_PROCUREMENT_TYPE"
+                        },
+                        "INDICATOR_BACKFLUSH": {
+                            "type": "string",
+                            "title": "INDICATOR_BACKFLUSH"
+                        },
+                        "STORAGE_LOCATION_FOR_EXTERNAL_PROC": {
+                            "type": "string",
+                            "title": "STORAGE_LOCATION_FOR_EXTERNAL_PROC"
+                        },
+                        "PROD_STORAGE_LOCATION": { 
+                            "type": "string",
+                            "title": "PROD_STORAGE_LOCATION"
+                        },
+                        "STOCK_DETERMINATION_GROUP": { 
+                            "type": "string",
+                            "title": "STOCK_DETERMINATION_GROUP"
+                        },
+                        "SCHEDULING_MARGIN_KEY": { 
+                            "type": "string",
+                            "title": "SCHEDULING_MARGIN_KEY"
+                        },
+                        "SAFETY_STOCK": {
+                            "type": "string",
+                            "title": "SAFETY_STOCK",
+                            "description": "SAFETY_STOCK"
+                        },
+                        "MINIMUM_SAFETY_STOCK": {
+                            "type": "string",
+                            "title": "MINIMUM_SAFETY_STOCK",
+                            "description": "MINIMUM_SAFETY_STOCK"
+                        },
+                        "SAFETY_TIME_INDICATOR": { 
+                            "type": "string",
+                            "title": "SAFETY_TIME_INDICATOR"
+                        },
+                        "PLANNING_STRATEGY_GROUP": { 
+                            "type": "string",
+                            "title": "PLANNING_STRATEGY_GROUP"
+                        },
+                        "CHECK_GROUP_FOR_AVAILABILTIY": { 
+                            "type": "string",
+                            "title": "CHECK_GROUP_FOR_AVAILABILTIY"
+                        },
+                        "DEPENDENT_REQUIREMENT_FOR_INDIVIDUAL": { 
+                            "type": "string",
+                            "title": "DEPENDENT_REQUIREMENT_FOR_INDIVIDUAL"
+                        },
+
+                        "REPETATIVE_MANUFACTURING_ALLOWED": { 
+                            "type": "boolean",
+                            "title": "REPETATIVE_MANUFACTURING_ALLOWED"
+                        },
+
+                        "REPETATIVE_MANUFACTURING_PROFILE": { 
+                            "type": "string",
+                            "title": "REPETATIVE_MANUFACTURING_PROFILE"
+                        },
+                        "MRP_GROUP_TEXT": { 
+                            "type": "string",
+                            "title": "MRP_GROUP_TEXT"
+                        },
+                        "ABC_INDICATOR_TEXT": { 
+                            "type": "string",
+                            "title": "ABC_INDICATOR_TEXT"
+                        },
+                        "MRP_TYPE_TEXT": { 
+                            "type": "string",
+                            "title": "MRP_TYPE_TEXT"
+                        },
+                        "MRP_CONTROLLER_TEXT": { 
+                            "type": "string",
+                            "title": "MRP_CONTROLLER_TEXT"
+                        },
+                        "LOT_SIZING_PROCEDURE_TEXT": { 
+                            "type": "string",
+                            "title": "LOT_SIZING_PROCEDURE_TEXT"
+                        },
+                        "PROCUREMENT_TYPE_TEXT": { 
+                            "type": "string",
+                            "title": "PROCUREMENT_TYPE_TEXT"
+                        },
+                        "SPECIAL_PROCUREMENT_TYPE_TEXT": { 
+                            "type": "string",
+                            "title": "SPECIAL_PROCUREMENT_TYPE_TEXT"
+                        },
+                        "INDICATOR_BACKFLUSH_TEXT": { 
+                            "type": "string",
+                            "title": "INDICATOR_BACKFLUSH_TEXT"
+                        },
+                        "STORAGE_LOCATION_FOR_EXTERNAL_PROC_TEXT": { 
+                            "type": "string",
+                            "title": "STORAGE_LOCATION_FOR_EXTERNAL_PROC_TEXT"
+                        },
+                        "PROD_STORAGE_LOCATION_TEXT": { 
+                            "type": "string",
+                            "title": "PROD_STORAGE_LOCATION_TEXT"
+                        },
+
+                        "STOCK_DETERMINATION_GROUP_TEXT": { 
+                            "type": "string",
+                            "title": "STOCK_DETERMINATION_GROUP_TEXT"
+                        },
+                        "SCHEDULING_MARGIN_KEY_TEXT": { 
+                            "type": "string",
+                            "title": "SCHEDULING_MARGIN_KEY_TEXT"
+                        },
+                        "SAFETY_TIME_INDICATOR_TEXT": { 
+                            "type": "string",
+                            "title": "SAFETY_TIME_INDICATOR_TEXT"
+                        },
+                        "PLANNING_STRATEGY_GROUP_TEXT": { 
+                            "type": "string",
+                            "title": "PLANNING_STRATEGY_GROUP_TEXT"
+                        },
+                        "CHECK_GROUP_FOR_AVAILABILITY_TEXT": { 
+                            "type": "string",
+                            "title": "CHECK_GROUP_FOR_AVAILABILITY_TEXT"
+                        },
+                        "DEPENDENT_REQUIREMENT_INDIVIDUAL_TEXT": { 
+                            "type": "string",
+                            "title": "DEPENDENT_REQUIREMENT_INDIVIDUAL_TEXT"
+                        },
+                        "REPETATIVE_MANUFACTURING_ALLOWED_TEXT": { 
+                            "type": "string",
+                            "title": "REPETATIVE_MANUFACTURING_ALLOWED_TEXT"
+                        },
+                        "REPETATIVE_MANUFACTURING_PROFILE_TEXT": { 
+                            "type": "string",
+                            "title": "REPETATIVE_MANUFACTURING_PROFILE_TEXT"
+                        }
+
+                       
+                    }
+                },
+               
+                "store": {
+                    "title": "store",
+                    "type": "object",
+                    "properties": {
+                        "STORAGE_LOCATION": {
+                            "type": "string",
+                            "title": "STORAGE_LOCATION"
+                        },
+                        "STORAGE_BIN": {
+                            "type": "string",
+                            "title": "STORAGE_BIN"
+                        },
+                        "MAXIMUM_STORAGE_PERIOD": {
+                            "type": "string",
+                            "title": "MAXIMUM_STORAGE_PERIOD"
+                        },
+                        "TIME_UNIT": {
+                            "type": "string",
+                            "title": "TIME_UNIT"
+                        },
+                        "BATCH_MGMT_REQUIRE_INDICATOR": {
+                            "type": "boolean",
+                            "title": "BATCH_MGMT_REQUIRE_INDICATOR"
+                        },
+                        "STORAGE_LOCATION_TEXT": { 
+                            "type": "string",
+                            "title": "STORAGE_LOCATION_TEXT"
+                        },
+                        "STORAGE_BIN_TEXT": { 
+                            "type": "string",
+                            "title": "STORAGE_BIN_TEXT"
+                        },
+                        "TIME_UNIT_TEXT": { 
+                            "type": "string",
+                            "title": "TIME_UNIT_TEXT"
+                        },
+                        "BATCH_MGMT_REQUIRE_INDICATOR_TEXT": { 
+                            "type": "string",
+                            "title": "BATCH_MGMT_REQUIRE_INDICATOR_TEXT"
+                        }
+                    }
+                },
+                "quality": {
+                    "title": "quality",
+                    "type": "object",
+                    "properties": {
+                        "CATLOG_PROFILE": {
+                            "type": "string",
+                            "title": "CATLOG_PROFILE"
+                        },
+                        "QM_IN_PROC_ACTIVE": {
+                            "type": "boolean",
+                            "title": "QM_IN_PROC_ACTIVE"
+                        },
+                        "HANDLING_UNIT_TYPE": {
+                            "type": "string",
+                            "title": "HANDLING_UNIT_TYPE"
+                        },
+                        "INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE": {
+                            "type": "string",
+                            "title": "INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE"
+                        },
+                        "INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE_B": {
+                            "type": "boolean",
+                            "title": "INSPECTION_TYPE_MATERIAL_COMBINATION_IS_ACTIVE_B"
+                        },
+                        "MINIMUM_REMAINING_SHELF_LIFE": {
+                            "type": "string",
+                            "title": "MINIMUM_REMAINING_SHELF_LIFE"
+                        },
+                        "TOTAL_SHELF_LIFE": {
+                            "type": "string",
+                            "title": "TOTAL_SHELF_LIFE"
+                        },
+                        "PERIOD_INDICATOR_SLED": {
+                            "type": "string",
+                            "title": "PERIOD_INDICATOR_SLED"
+                        },
+                        "PERIOD_INDICATOR_SLED_TEXT": {
+                            "type": "string",
+                            "title": "PERIOD_INDICATOR_SLED"
+                        },
+                        "MINIMUM_REMAINING_SHELF_LIFE_TEXT": {
+                            "type": "string",
+                            "title": "MINIMUM_REMAINING_SHELF_LIFE_TEXT"
+                        },
+                        "TOTAL_SHELF_LIFE_TEXT":{
+                            "type": "string",
+                            "title": "TOTAL_SHELF_LIFE_TEXT"
+                        },
+                        "INSPECTION_SETUP":{
+                            "type": "string",
+                            "title": "INSPECTION_SETUP"
+                        }
+                    }
+                },
+                "finance": {
+                    "title": "finance",
+                    "type": "object",
+                    "properties": {
+                        "CONTROL_CODE": {
+                            "type": "string",
+                            "title": "CONTROL_CODE"
+                        },
+                        "PROFIT_CENTER": {
+                            "type": "string",
+                            "title": "PROFIT_CENTER"
+                        },
+                        "VALUATION_TYPE": {
+                            "type": "string",
+                            "title": "VALUATION_TYPE"
+                        },
+                        "VALUATION_CATEGORY": {
+                            "type": "string",
+                            "title": "VALUATION_CATEGORY"
+                        },
+                        "VALUATION_CLASS": {
+                            "type": "string",
+                            "title": "VALUATION_CLASS"
+                        },
+                        "PRICE_CONTROL_INDICATOR": {
+                            "type": "string",
+                            "title": "PRICE_CONTROL_INDICATOR"
+                        },
+                        "MOVING_AVG_PRICE_PER_PERIODIC_UNIT_PRICE": {
+                            "type": "string",
+                            "title": "MOVING_AVG_PRICE_PER_PERIODIC_UNIT_PRICE"
+                        },
+                        "PRICE_UNIT": {
+                            "type": "string",
+                            "title": "PRICE_UNIT"
+                        },
+                        "FUTURE_PRICE": {
+                            "type": "string",
+                            "title": "FUTURE_PRICE"
+                        },
+                        "ORIGIN_OF_MATERIAL": {
+                            "type": "string",
+                            "title": "ORIGIN_OF_MATERIAL"
+                        },
+                        "MATERIAL_COST_WITH_QUANTITY_STRUCTURE": {
+                            "type": "string",
+                            "title": "MATERIAL_COST_WITH_QUANTITY_STRUCTURE"
+                        },
+                        "MATERIAL_RELATED_ORIGIN": {
+                            "type": "string",
+                            "title": "MATERIAL_RELATED_ORIGIN"
+                        },
+                        "FUTURE_PLANNED_PRICE_1": {
+                            "type": "string",
+                            "title": "FUTURE_PLANNED_PRICE_1"
+                        },
+                        "DATE_FROM_FUTURE_PLAN1_VALID": {
+                            "type": "string",
+                            "title": "DATE_FROM_FUTURE_PLAN1_VALID"
+                        },
+                        "FUTURE_PLANNED_PRICE_2": {
+                            "type": "string",
+                            "title": "FUTURE_PLANNED_PRICE_2"
+                        },
+                        "DATE_FROM_FUTURE_PLAN2_VALID": {
+                            "type": "string",
+                            "title": "DATE_FROM_FUTURE_PLAN2_VALID"
+                        },
+                        "DEPARTURE_COUNTRY_GOODS_SENT": {
+                            "type": "string",
+                            "title": "DEPARTURE_COUNTRY_GOODS_SENT"
+                        },
+                        
+                        "DEPARTURE_COUNTRY_GOODS_SENT_TEXT": {
+                            "type": "string",
+                            "title": "DEPARTURE_COUNTRY_GOODS_SENT_TEXT"
+                        },
+                        "CONTROL_CODE_TEXT": {
+                            "type": "string",
+                            "title": "CONTROL_CODE_TEXT"
+                        },
+                        "PROFIT_CENTER_TEXT": {
+                            "type": "string",
+                            "title": "PROFIT_CENTER_TEXT"
+                        },
+                        "VALUATION_TYPE_TEXT": {
+                            "type": "string",
+                            "title": "VALUATION_TYPE_TEXT"
+                        },
+                        "VALUATION_CATEGORY_TEXT": {
+                            "type": "string",
+                            "title": "VALUATION_CATEGORY_TEXT"
+                        },
+                        "VALUATION_CLASS_TEXT": {
+                            "type": "string",
+                            "title": "VALUATION_CLASS_TEXT"
+                        },
+                        "PRICE_CONTROL_INDICATOR_TEXT": {
+                            "type": "string",
+                            "title": "PRICE_CONTROL_INDICATOR_TEXT"
+                        },
+                        "to_SalesText": {
+                            "type": "object",
+                            "title": "to_SalesText",
+                            "properties": {
+                                "results": {
+                                    "type" : "array",
+                                    "title":"results",
+                                    "items":{
+                                        "type": "object",
+                                        "title":"items",
+                                        "properties": {
+
+                                        "Product": {
+                                            "type": "string",
+                                            "title": "Product"
+                                        },
+                                        "Country_Text": {
+                                            "type": "string",
+                                            "title": "Country_Text"
+                                        },
+                                        "TaxCategory_Text": {
+                                            "type": "string",
+                                            "title": "TaxCategory_Text"
+                                        },
+                                        "TaxClassification_Text": {
+                                            "type": "string",
+                                            "title": "TaxClassification_Text"
+                                        }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        
+                        "to_SalesTax": {
+                            "type": "object",
+                            "title": "to_SalesTax",
+                            "properties": {
+                                "results": {
+                                    "type" : "array",
+                                    "title":"results",
+                                    "items":{
+                                        "type": "object",
+                                        "title":"items",
+                                        "properties": {
+                                        
+                                        "TaxCategory": {
+                                            "type": "string",
+                                            "title": "TaxCategory"
+                                        },
+                                        "TaxClassification": {
+                                            "type": "string",
+                                            "title": "TaxClassification"
+                                        },
+                                        "Product": {
+                                            "type": "string",
+                                            "title": "Product"
+                                        },
+                                        "Country": {
+                                            "type": "string",
+                                            "title": "Country"
+                                        }
+                                    }
+                                    }
+                                }
+                            }
+                        },
+                        "COUNTRY": {
+                            "type": "string",
+                            "title": "COUNTRY"
+                        },
+                        "COUNTRY_TEXT": {
+                            "type": "string",
+                            "title": "COUNTRY_TEXT"
+                        }
+                    }
+                },
+                "sales_marketing": {
+                    "title": "sales_marketing",
+                    "type": "object",
+                    "properties": {
+                        "SALES_ORGANIZATION": {
+                            "type": "string",
+                            "title": "SALES_ORGANIZATION"
+                        },
+                        "DISTRIBUTION_CHANNEL": {
+                            "type": "string",
+                            "title": "DISTRIBUTION_CHANNEL"
+                        },
+                        "SALES_UNIT": {
+                            "type": "string",
+                            "title": "SALES_UNIT"
+                        },
+                        "DELIVERING_PLANT": {
+                            "type": "string",
+                            "title": "DELIVERING_PLANT"
+                        },
+                        "CASH_DISCOUNT_INDICATOR": {
+                            "type": "boolean",
+                            "title": "CASH_DISCOUNT_INDICATOR"
+                        },
+                        "MIN_ORDER_QUANTITY_BUOM": {
+                            "type": "string",
+                            "title": "MIN_ORDER_QUANTITY_BUOM"
+                        },
+                        "MIN_DELIVERY_QUANTITY": {
+                            "type": "string",
+                            "title": "MIN_DELIVERY_QUANTITY"
+                        },
+                        "DELIVERY_UNIT": {
+                            "type": "string",
+                            "title": "DELIVERY_UNIT"
+                        },
+                        "UOM_DELIVERY_UNIT": {
+                            "type": "string",
+                            "title": "UOM_DELIVERY_UNIT"
+                        },
+                        "ROUNDING_PROFILE": {
+                            "type": "string",
+                            "title": "ROUNDING_PROFILE"
+                        },
+                        "MATERIAL_STATISTIC_GROUP": {
+                            "type": "string",
+                            "title": "MATERIAL_STATISTIC_GROUP"
+                        },
+                        "ITEM_CATEGORY_GROUP": {
+                            "type": "string",
+                            "title": "ITEM_CATEGORY_GROUP"
+                        },
+                        "PRICING_REFERENCE_MATERIAL": {
+                            "type": "string",
+                            "title": "PRICING_REFERENCE_MATERIAL"
+                        },
+                        "MATERIAL_PRICE_GROUP": {
+                            "type": "string",
+                            "title": "MATERIAL_PRICE_GROUP"
+                        },
+                        "ACCOUNT_ASSIGNMENT_GROUP": {
+                            "type": "string",
+                            "title": "ACCOUNT_ASSIGNMENT_GROUP"
+                        },
+                        "COMISSION_GROUP": {
+                            "type": "string",
+                            "title": "COMISSION_GROUP"
+                        },
+                        "MATERIAL_GROUP_1": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_1"
+                        },
+                        "MATERIAL_GROUP_2": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_2"
+                        },
+                        "MATERIAL_GROUP_3": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_3"
+                        },
+                        "MATERIAL_GROUP_4": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_4"
+                        },
+                        "MATERIAL_GROUP_5": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_5"
+                        },
+                        "TRANSPORTATION_GROUP": {
+                            "type": "string",
+                            "title": "TRANSPORTATION_GROUP"
+                        },
+                        "LOADING_GROUP": {
+                            "type": "string",
+                            "title": "LOADING_GROUP"
+                        },
+                        "SALES_ORGANIZATION_TEXT": {
+                            "type": "string",
+                            "title": "SALES_ORGANIZATION_TEXT"
+                        },
+                        "DISTRIBUTION_CHANNEL_TEXT": {
+                            "type": "string",
+                            "title": "DISTRIBUTION_CHANNEL_TEXT"
+                        },
+                        "SALES_UNIT_TEXT": {
+                            "type": "string",
+                            "title": "SALES_UNIT_TEXT"
+                        },
+                        "DELIVERING_PLANT_TEXT": {
+                            "type": "string",
+                            "title": "DELIVERING_PLANT_TEXT"
+                        },
+                        "UOM_DELIVERY_UNIT_TEXT": {
+                            "type": "string",
+                            "title": "UOM_DELIVERY_UNIT_TEXT"
+                        },
+                        "ROUNDING_PROFILE_TEXT": {
+                            "type": "string",
+                            "title": "ROUNDING_PROFILE_TEXT"
+                        },
+                        "MATERIAL_STATISTIC_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_STATISTIC_GROUP_TEXT"
+                        },
+                        "ITEM_CATEGORY_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "ITEM_CATEGORY_GROUP_TEXT"
+                        },
+                        "PRICING_REFERENCE_MATERIAL_TEXT": {
+                            "type": "string",
+                            "title": "PRICING_REFERENCE_MATERIAL_TEXT"
+                        },
+                        "MATERIAL_PRICE_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_PRICE_GROUP_TEXT"
+                        },
+                        "ACCOUNT_ASSIGNMENT_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "ACCOUNT_ASSIGNMENT_GROUP_TEXT"
+                        },
+                        "COMISSION_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "COMISSION_GROUP_TEXT"
+                        },
+                        "MATERIAL_GROUP_1_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_1_TEXT"
+                        },
+                        "MATERIAL_GROUP_2_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_2_TEXT"
+                        },
+                        "MATERIAL_GROUP_3_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_3_TEXT"
+                        },
+                        "MATERIAL_GROUP_4_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_4_TEXT"
+                        },
+                        "MATERIAL_GROUP_5_TEXT": {
+                            "type": "string",
+                            "title": "MATERIAL_GROUP_5_TEXT"
+                        },
+                        "TRANSPORTATION_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "TRANSPORTATION_GROUP_TEXT"
+                        },
+                        "LOADING_GROUP_TEXT": {
+                            "type": "string",
+                            "title": "LOADING_GROUP_TEXT"
+                        }
+                    }
+                }
+            }
+        },
+        "category": "standard"
+    }
+}

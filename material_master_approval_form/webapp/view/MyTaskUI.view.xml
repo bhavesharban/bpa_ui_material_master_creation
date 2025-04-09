@@ -1,0 +1,35 @@
+<mvc:View controllerName="com.ibs.materialmasterapprovalform.controller.MyTaskUI" xmlns:mvc="sap.ui.core.mvc"
+ displayBlock="true" xmlns="sap.m" xmlns:uxap="sap.uxap" xmlns:layout="sap.ui.layout">
+    <App id="app">
+        <pages>
+            <Page showHeader="false" showFooter="false">
+                <content>
+                    <uxap:ObjectPageLayout id="objectPageLayout">
+                        <uxap:headerTitle>
+                            <uxap:ObjectPageHeader objectTitle="Material Creation - {context>/request_no}" />
+		                </uxap:headerTitle>
+                        <uxap:headerContent>
+                            <layout:VerticalLayout class="header">
+                                <layout:HorizontalLayout allowWrapping="true">
+                
+                                    <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                        <ObjectStatus text="Request Creation Date"/>
+                                        <ObjectStatus class="sapUiTinyMarginTop" text="{path:'baseModel>/reqDate',formatter:'.formatter.formatDate'}"/>
+                                    </layout:VerticalLayout>
+                                    <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                        <ObjectStatus text="Created By"/>
+                                        <ObjectStatus text="{path:'baseModel>/createdUser'}" class="sapUiTinyMarginTop"/>
+                                    </layout:VerticalLayout>
+                                    <layout:VerticalLayout class="sapUiMediumMarginEnd">
+                                        <ObjectStatus text="Status" />
+                                        <ObjectStatus text="Pending for Approval" state="Information" class="sapUiTinyMarginTop"/>
+                                    </layout:VerticalLayout>
+                                </layout:HorizontalLayout>
+                            </layout:VerticalLayout>
+                        </uxap:headerContent>
+                    </uxap:ObjectPageLayout>
+                </content>
+            </Page>
+        </pages>
+    </App>
+</mvc:View>

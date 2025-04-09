@@ -1,0 +1,17 @@
+/* Enter your custom styles here */
+.sapUiFormResGrid>div {
+    padding: 1rem 0.75rem;
+    box-sizing: border-box;
+    padding-bottom: 5rem !important;
+}
+
+.tableClass {
+    padding-bottom: 5rem !important;
+}
+
+.tableForm{
+    padding: 1rem 0.75rem;
+    box-sizing: border-box;
+    padding-bottom: 0rem !important;
+
+}

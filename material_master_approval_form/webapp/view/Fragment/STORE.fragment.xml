@@ -1,0 +1,83 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core"
+	xmlns:f="sap.ui.layout.form"
+		xmlns:l="sap.ui.layout">
+		 <VBox>
+        	<f:SimpleForm id="store"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title=""
+			labelSpanXL="4"
+			labelSpanL="3"
+			labelSpanM="4"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="0"
+			emptySpanL="4"
+			emptySpanM="0"
+			emptySpanS="0"
+			columnsXL="2"
+			columnsL="2"
+			columnsM="2"
+			singleContainerFullSize="false" >
+			<f:content>
+				<Label text="Store Location" required="true"/>
+				<ComboBox
+					editable="{context>/STORE}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/store/STORAGE_LOCATION}"
+					selectedKey="{context>/store/STORAGE_LOCATION_TEXT}"
+					
+					items="{
+						path: 'baseModel>/storageLocation',length : 10000,
+						sorter: { path: 'StorageLocationName' }
+					}">
+					<core:ListItem key="{baseModel>StorageLocationName}" text="{baseModel>StorageLocation}" additionalText="{baseModel>StorageLocationName}"/>
+				</ComboBox>
+				<Text text="{context>/store/STORAGE_LOCATION_TEXT}"></Text>
+				<!-- <Input value="{context>/store/STORAGE_LOCATION}" editable="{context>/STORE}" change="onQualityChange"/> -->
+
+				<Label text="Storage Bin" />
+				<Input value="{context>/store/STORAGE_BIN}" editable="{context>/STORE}" change="onQualityChange"/>
+
+				<Label text="Maximum Storage Period" />
+				<Input value="{context>/store/MAXIMUM_STORAGE_PERIOD}" editable="{context>/STORE}" change="onQualityChange"/>
+
+				<Label text="Time Unit" />
+				<ComboBox
+					editable="{context>/STORE}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/store/TIME_UNIT}"
+					selectedKey="{context>/store/TIME_UNIT_TEXT}"
+					
+					items="{
+						path: 'baseModel>/storeTimeUnit',length : 10000,
+						sorter: { path: 'UnitOfMeasureLongName' }
+					}">
+					<core:ListItem key="{baseModel>UnitOfMeasureLongName}" text="{baseModel>UnitOfMeasure}" additionalText="{baseModel>UnitOfMeasureLongName}"/>
+				</ComboBox>
+				<Text text="{context>/store/TIME_UNIT_TEXT}"></Text>
+				<!-- <Input value="{context>/store/TIME_UNIT}" editable="{context>/STORE}" change="onQualityChange"/> -->
+
+				<Label text="Batch MGMT Require Indicator" required="true"/>
+				<ComboBox
+					editable="{context>/STORE}"
+					change="onBooleanValueChange"
+					selectedKey="{context>/store/BATCH_MGMT_REQUIRE_INDICATOR}"
+					>
+					<core:ListItem key="true" text="Yes" />
+					<core:ListItem key="false" text="No" />
+
+				</ComboBox>
+				<!-- <Input value="{context>/store/BATCH_MGMT_REQUIRE_INDICATOR}" editable="{context>/STORE}" change="onQualityChange"/> -->
+				
+				</f:content>
+		</f:SimpleForm>
+  
+    </VBox>
+</core:FragmentDefinition>

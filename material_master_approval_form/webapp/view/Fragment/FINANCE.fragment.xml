@@ -1,0 +1,221 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core"
+	xmlns:f="sap.ui.layout.form"
+		xmlns:l="sap.ui.layout">
+		 <VBox>
+		<f:SimpleForm id="finance"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title=""
+			labelSpanXL="4"
+			labelSpanL="3"
+			labelSpanM="4"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="0"
+			emptySpanL="4"
+			emptySpanM="0"
+			emptySpanS="0"
+			columnsXL="2"
+			columnsL="2"
+			columnsM="2"
+			singleContainerFullSize="false" >
+			<f:content>
+				<core:Title text="" />
+				<Label text="Country" />
+				<ComboBox
+					editable="{context>/FINANCE}"
+					 change="onfinanceCountryChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/finance/COUNTRY}"
+					selectedKey="{context>/finance/COUNTRY_TEXT}"
+					items="{
+						path: 'baseModel>/companyCountry',length : 10000,
+						sorter: { path: 'CountryName' }
+					}">
+					<core:ListItem key="{baseModel>CountryName}" text="{baseModel>Country}" additionalText="{baseModel>CountryName}"/>
+				</ComboBox>
+				<Text text="{context>/finance/COUNTRY_TEXT}"></Text>
+
+				<Label text="Control Code" id="controlCodeLabelId"/>
+				<ComboBox
+					editable="{context>/FINANCE}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/finance/CONTROL_CODE}"
+					selectedKey="{context>/finance/CONTROL_CODE_TEXT}"
+					items="{
+						path: 'baseModel>/controlCode',length : 10000,
+						sorter: { path: 'CountryCode' }
+					}">
+					<core:ListItem key="{baseModel>CountryCode}" text="{baseModel>ConsumptionTaxCtrlCode}" additionalText="{baseModel>CountryCode}"/>
+				</ComboBox>
+				<Text text="{context>/finance/CONTROL_CODE_TEXT}"></Text>
+
+				<Label text="Profit Center" />
+				<ComboBox
+					editable="{context>/FINANCE}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/finance/PROFIT_CENTER}"
+					selectedKey="{context>/finance/PROFIT_CENTER_TEXT}"
+					items="{
+						path: 'baseModel>/profitCenter',length : 10000,
+						sorter: { path: 'ProfitCenterName' }
+					}">
+					<core:ListItem key="{baseModel>ProfitCenterName}" text="{baseModel>ProfitCenter}" additionalText="{baseModel>ProfitCenterName}"/>
+				</ComboBox>
+				<Text text="{context>/finance/PROFIT_CENTER_TEXT}"></Text>
+				
+
+				<Label text="Valuation Category" />
+				<ComboBox
+					editable="{context>/FINANCE}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/finance/VALUATION_CATEGORY}"
+					selectedKey="{context>/finance/VALUATION_CATEGORY_TEXT}"
+					items="{
+						path: 'baseModel>/valuationCategory',length : 10000,
+						sorter: { path: 'InventoryValuationCategoryName' }
+					}">
+					<core:ListItem key="{baseModel>InventoryValuationCategoryName}" text="{baseModel>InventoryValuationCategory}" additionalText="{baseModel>InventoryValuationCategoryName}"/>
+				</ComboBox>
+				<Text text="{context>/finance/VALUATION_CATEGORY_TEXT}"></Text>
+
+				<Label text="Valuation Class" />
+				<ComboBox
+					editable="{context>/FINANCE}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/finance/VALUATION_CLASS}"
+					selectedKey="{context>/finance/VALUATION_CLASS_TEXT}"
+					items="{
+						path: 'baseModel>/valuationClass',length : 10000,
+						sorter: { path: 'MaterialValClassDescription' }
+					}">
+					<core:ListItem key="{baseModel>MaterialValClassDescription}" text="{baseModel>MaterialValuationClass}" additionalText="{baseModel>MaterialValClassDescription}"/>
+				</ComboBox>
+				<Text text="{context>/finance/VALUATION_CLASS_TEXT}"></Text>
+
+				<Label text="Price Control Indicator" />
+				<ComboBox
+					editable="{context>/FINANCE}"
+					change="onChange"
+					showSecondaryValues= "true"
+					filterSecondaryValues= "true"
+					value="{context>/finance/PRICE_CONTROL_INDICATOR}"
+					selectedKey="{context>/finance/PRICE_CONTROL_INDICATOR_TEXT}"
+					items="{
+						path: 'baseModel>/priceControl',length : 10000,
+						sorter: { path: 'Name' }
+					}">
+					<core:ListItem key="{baseModel>Name}" text="{baseModel>InventoryValuationProcedure}" additionalText="{baseModel>Name}"/>
+				</ComboBox>
+				<Text text="{context>/finance/PRICE_CONTROL_INDICATOR_TEXT}"></Text>
+
+				<Label text="Moving Avg Price Per Periodic Unit Price" />
+				<Input value="{context>/finance/MOVING_AVG_PRICE_PER_PERIODIC_UNIT_PRICE}" editable="{context>/FINANCE}" change="FinanceChange"></Input>
+
+				<Label text="Price Unit" />
+				<Input value="{context>/finance/PRICE_UNIT}" editable="{context>/FINANCE}" change="FinanceChange"></Input>
+
+				<core:Title text="" />
+
+				<Label text="Future Price" />
+				<Input value="{context>/finance/FUTURE_PRICE}" editable="{context>/FINANCE}" change="FinanceChange"></Input>
+
+				<Label text="Origin of Material" />
+				<Input value="{context>/finance/ORIGIN_OF_MATERIAL}" editable="{context>/FINANCE}" change="FinanceChange"></Input>
+
+				<Label text="Material Cost with Quantity Structure" />
+				<ComboBox
+					editable="{context>/FINANCE}"
+					change="onBooleanValueChangeFinance"
+					selectedKey="{context>/finance/MATERIAL_COST_WITH_QUANTITY_STRUCTURE}">
+					<core:ListItem key="true" text="Yes" />
+					<core:ListItem key="false" text="No" />
+
+				</ComboBox>
+				<!-- <Input value="{context>/finance/MATERIAL_COST_WITH_QUANTITY_STRUCTURE}" editable="{context>/FINANCE}" change="FinanceChange"></Input> -->
+
+				<Label text="Material Related Origin" />
+				<ComboBox
+					editable="{context>/FINANCE}"
+					change="onBooleanValueChangeFinance"
+					selectedKey="{context>/finance/MATERIAL_RELATED_ORIGIN}">
+					<core:ListItem key="true" text="Yes" />
+					<core:ListItem key="false" text="No" />
+
+				</ComboBox>
+				<!-- <Input value="{context>/finance/MATERIAL_RELATED_ORIGIN}" editable="{context>/FINANCE}" change="FinanceChange"></Input> -->
+
+				<Label text="Future Planned Price 1" />
+				<Input value="{context>/finance/FUTURE_PLANNED_PRICE_1}" editable="{context>/FINANCE}" change="FinanceChange"></Input>
+
+				<Label text="Date From Future Plan1 Valid" />
+        <DatePicker 
+            valueFormat="yyyy-MM-dd"
+            displayFormat="dd/MM/yyyy"
+			editable="{context>/FINANCE}"
+            value="{path: 'context>/finance/DATE_FROM_FUTURE_PLAN1_VALID', type: 'sap.ui.model.type.String',formatter: '.formatter.formatDateTime'}"
+            change="onDateChange"/>
+
+				<Label text="Future Planned Price 2" />
+				<Input value="{context>/finance/FUTURE_PLANNED_PRICE_2}" editable="{context>/FINANCE}" change="FinanceChange"></Input>
+
+				<Label text="Date From Future Plan2 Valid" />
+				<DatePicker 
+            valueFormat="yyyy-MM-dd"
+			editable="{context>/FINANCE}"
+            displayFormat="dd/MM/yyyy"
+            value="{path: 'context>/finance/DATE_FROM_FUTURE_PLAN2_VALID', type: 'sap.ui.model.type.String',formatter: '.formatter.formatDateTime'}"
+            change="onDateChange"/> 
+						
+			</f:content>
+		</f:SimpleForm>
+     
+		<Table id="financeId"
+			inset="false" class="tableClass"
+			items="{context>/finance/to_SalesText/results}">
+			<columns>
+				<Column width="auto">
+					<Text text="Country" />
+				</Column>
+				<Column minScreenWidth="Tablet" demandPopin="true" width="auto">
+					<Text text="Tax Category" />
+				</Column>
+				<Column minScreenWidth="Tablet" demandPopin="true" width="auto">
+					<Text text="Tax Classification" />
+				</Column>
+			</columns>
+			<items>
+				<ColumnListItem vAlign="Middle">
+					<cells>
+						<Text text="{context>Country_Text}" />
+						<Text text="{context>TaxCategory_Text}" />
+						<ComboBox
+							change="onTaxClassificationChange"
+							showSecondaryValues="true"
+							filterSecondaryValues="true"
+							items="{
+								path: 'context>taxClassifications', templateShareable: false
+							}"
+							placeholder="Select Tax Classification"
+							selectedKey="{context>TaxClassification}">
+							<core:ListItem key="{context>key}" text="{context>text}" additionalText="{context>key}"/>
+						</ComboBox>
+					</cells>
+				</ColumnListItem>
+			</items>
+		</Table>
+
+    </VBox>
+	
+</core:FragmentDefinition>
